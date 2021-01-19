@@ -11,8 +11,8 @@ Here's some pages that will help you learn the tools.
 ### Modding Tools
 
 ### Utilities
-* *Asset Database* [Quickly find assets with Asset Database](https://github.com/ME3Tweaks/ME3Explorer/wiki/Finding-in-game-assets-quickly-%28Asset-Database%29)
-* *Package Dumper* [Find very specific usages of things with Package Dumper](https://github.com/ME3Tweaks/ME3Explorer/wiki/Find-very-specific-usages-of-things-with-Package-Dumper)
+* **Asset Database** [Quickly find assets with Asset Database](https://github.com/ME3Tweaks/ME3Explorer/wiki/Finding-in-game-assets-quickly-%28Asset-Database%29)
+* **Package Dumper** [Find very specific usages of things with Package Dumper](https://github.com/ME3Tweaks/ME3Explorer/wiki/Find-very-specific-usages-of-things-with-Package-Dumper)
 
 ## Simple Tutorials
 
