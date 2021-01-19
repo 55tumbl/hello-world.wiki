@@ -22,9 +22,14 @@ Here's some pages that will help you learn the tools.
 * Package Editor: [How To Change Hair, Eye, and Skin Color for NPCS](https://github.com/ME3Tweaks/ME3Explorer/wiki/How-To-Change-Hair,-Eye,-and-Skin-Color-for-NPCS)
 * Coalesced and TLK Editor: [Make a new email](https://github.com/ME3Tweaks/ME3Explorer/wiki/Make-a-new-email)
 
+## Advanced Tutorials
 
-## Textures
+**ME1**
 * [Creating ME1 DLC mods with custom textures](https://github.com/ME3Tweaks/ME3Explorer/wiki/Creating-ME1-DLC-mods-with-custom-textures)
+
+**ME3**
+* [Adding Hair to the Character Creator](https://github.com/ME3Tweaks/ME3Explorer/wiki/Mass-Effect-3-Tutorial:--Adding-Hair-to-the-Character-Creator)
+
 
 ## WIP tutorials
 * [Changing armor on characters with an existing asset](https://github.com/ME3Tweaks/ME3Explorer/wiki/Changing-armor-on-characters-with-an-existing-asset)
