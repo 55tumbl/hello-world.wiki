@@ -3,7 +3,7 @@ On the menu: Plot Variables, Transitions and Conditionals.
 ## Plot variables
 
 * Plot variables are global variables that are always accessible by the game.
-* Plot variables are systematically stored in all saved games, although some may be stored in the player profile instead.
+* Plot variables are systematically stored in all saved games, although some of the vanilla ones may be stored in the player profile instead.
 * Plot variables are typically of type `Bool` or `Int`, but can also be `Float`.
 * Plot variables are referred to via their index (a positive integer). Plot variables of different type can use the same index, e.g. `Plot Bool 1234` and `Plot Int 1234` are distinct.
 * Plot variables are not declared anywhere, but start to exist once they are assigned a value different from the default. By default, any plot `Bool` is FALSE, and any Plot `Int` or `Float` is equal to 0.
