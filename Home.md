@@ -18,9 +18,9 @@ Here's some pages that will help you learn the tools.
 ## Simple Tutorials
 
 **ME3**
-* Package Editor: [Adding Helmets Back To Cutscenes That Remove Them](https://github.com/ME3Tweaks/ME3Explorer/wiki/Adding-Helmets-Back-To-Cutscenes-That-Remove-Them)
-* Package Editor: [How To Change Hair, Eye, and Skin Color for NPCS](https://github.com/ME3Tweaks/ME3Explorer/wiki/How-To-Change-Hair,-Eye,-and-Skin-Color-for-NPCS)
-* Coalesced and TLK Editor: [Make a new email](https://github.com/ME3Tweaks/ME3Explorer/wiki/Make-a-new-email)
+* [Adding Helmets Back To Cutscenes That Remove Them](https://github.com/ME3Tweaks/ME3Explorer/wiki/Adding-Helmets-Back-To-Cutscenes-That-Remove-Them) (Package Editor)
+* [How To Change Hair, Eye, and Skin Color for NPCS](https://github.com/ME3Tweaks/ME3Explorer/wiki/How-To-Change-Hair,-Eye,-and-Skin-Color-for-NPCS) (Package Editor)
+* [Make a new email](https://github.com/ME3Tweaks/ME3Explorer/wiki/Make-a-new-email) (Coalesced and TLK Editor)
 
 ## Advanced Tutorials
 
