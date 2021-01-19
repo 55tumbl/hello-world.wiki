@@ -13,3 +13,8 @@ Here's some pages that will help you learn the tools.
 ### Package Editor
 * [Package Editor Basics](https://github.com/ME3Tweaks/ME3Explorer/wiki/Package-Editor-Basics)
 * Example ME3: [Adding Helmets Back To Cutscenes That Remove Them](https://github.com/ME3Tweaks/ME3Explorer/wiki/Adding-Helmets-Back-To-Cutscenes-That-Remove-Them)
+
+
+
+## WIP tutorials
+* [Changing armor on characters with an existing asset](https://github.com/ME3Tweaks/ME3Explorer/wiki/Changing-armor-on-characters-with-an-existing-asset)
