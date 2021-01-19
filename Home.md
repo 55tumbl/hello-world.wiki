@@ -4,7 +4,7 @@ If you're a mod developer and want to write a tutorial on how to do something mo
 
 Here's some pages that will help you learn the tools.
 
-## Toolset
+# Toolset
 
 * [How to build the toolset from source](https://github.com/ME3Tweaks/ME3Explorer/wiki/How-to-build-the-toolset-from-source)
 
@@ -15,11 +15,11 @@ Here's some pages that will help you learn the tools.
 * **Asset Database.** [Quickly find assets](https://github.com/ME3Tweaks/ME3Explorer/wiki/Finding-in-game-assets-quickly-%28Asset-Database%29)
 * **Package Dumper.** [Find very specific usages of things](https://github.com/ME3Tweaks/ME3Explorer/wiki/Find-very-specific-usages-of-things-with-Package-Dumper)
 
-## File & Data format
+# File & Data format
 * [Textures in the Mass Effect Trilogy](https://github.com/ME3Tweaks/ME3Explorer/wiki/Textures-in-the-Mass-Effect-Trilogy)
 * [Mass Effect 2 Coalesced.ini file format](https://github.com/ME3Tweaks/ME3Explorer/wiki/Mass-Effect-2-Coalesced.ini-file-format)
 
-## Tutorials
+# Tutorials
 
 **ME1**
 * [*advanced*] [Creating ME1 DLC mods with custom textures](https://github.com/ME3Tweaks/ME3Explorer/wiki/Creating-ME1-DLC-mods-with-custom-textures)
