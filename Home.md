@@ -29,7 +29,7 @@ Here's some pages that will help you learn the tools.
 
 **ME3**
 * [Adding Hair to the Character Creator](https://github.com/ME3Tweaks/ME3Explorer/wiki/Mass-Effect-3-Tutorial:--Adding-Hair-to-the-Character-Creator)
-
+* [Adding a Datapad and Message](https://github.com/ME3Tweaks/ME3Explorer/wiki/Tutorial:-Adding-a-Datapad-and-Message-to-Mass-Effect-3)
 
 ## WIP tutorials
 * [Changing armor on characters with an existing asset](https://github.com/ME3Tweaks/ME3Explorer/wiki/Changing-armor-on-characters-with-an-existing-asset)
