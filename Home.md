@@ -2,10 +2,14 @@ Welcome to the ME3Explorer wiki!
 
 If you're a mod developer and want to write a tutorial on how to do something modding related, feel free to make pages on this wiki and link to them on the ME3Tweaks Discord's #resources channel.
 
-Here's some pages that will help you learn the tools.
+
+# File & Data format
+* [Textures in the Mass Effect Trilogy](https://github.com/ME3Tweaks/ME3Explorer/wiki/Textures-in-the-Mass-Effect-Trilogy)
+* [Mass Effect 2 Coalesced.ini file format](https://github.com/ME3Tweaks/ME3Explorer/wiki/Mass-Effect-2-Coalesced.ini-file-format)
+
+
 
 # Toolset
-
 * [How to build the toolset from source](https://github.com/ME3Tweaks/ME3Explorer/wiki/How-to-build-the-toolset-from-source)
 
 ### Modding Tools
@@ -15,9 +19,8 @@ Here's some pages that will help you learn the tools.
 * **Asset Database.** [Quickly find assets](https://github.com/ME3Tweaks/ME3Explorer/wiki/Finding-in-game-assets-quickly-%28Asset-Database%29)
 * **Package Dumper.** [Find very specific usages of things](https://github.com/ME3Tweaks/ME3Explorer/wiki/Find-very-specific-usages-of-things-with-Package-Dumper)
 
-# File & Data format
-* [Textures in the Mass Effect Trilogy](https://github.com/ME3Tweaks/ME3Explorer/wiki/Textures-in-the-Mass-Effect-Trilogy)
-* [Mass Effect 2 Coalesced.ini file format](https://github.com/ME3Tweaks/ME3Explorer/wiki/Mass-Effect-2-Coalesced.ini-file-format)
+
+
 
 # Tutorials
 
