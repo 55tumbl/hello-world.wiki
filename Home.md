@@ -22,19 +22,14 @@ Here's some pages that will help you learn the tools.
 ## Tutorials
 
 **ME1**
-* [Creating ME1 DLC mods with custom textures](https://github.com/ME3Tweaks/ME3Explorer/wiki/Creating-ME1-DLC-mods-with-custom-textures)
+* [*advanced*] [Creating ME1 DLC mods with custom textures](https://github.com/ME3Tweaks/ME3Explorer/wiki/Creating-ME1-DLC-mods-with-custom-textures)
 
 **ME3**
 * [*easy*] [Adding Helmets Back To Cutscenes That Remove Them](https://github.com/ME3Tweaks/ME3Explorer/wiki/Adding-Helmets-Back-To-Cutscenes-That-Remove-Them) (Package Editor)
-* [How To Change Hair, Eye, and Skin Color for NPCS](https://github.com/ME3Tweaks/ME3Explorer/wiki/How-To-Change-Hair,-Eye,-and-Skin-Color-for-NPCS) (Package Editor)
-* [Make a new email](https://github.com/ME3Tweaks/ME3Explorer/wiki/Make-a-new-email) (Coalesced and TLK Editor)
+* [*easy*] [How To Change Hair, Eye, and Skin Color for NPCS](https://github.com/ME3Tweaks/ME3Explorer/wiki/How-To-Change-Hair,-Eye,-and-Skin-Color-for-NPCS) (Package Editor)
+* [*easy*] [Make a new email](https://github.com/ME3Tweaks/ME3Explorer/wiki/Make-a-new-email) (Coalesced and TLK Editor)
+* [*advanced*] [Adding Hair to the Character Creator](https://github.com/ME3Tweaks/ME3Explorer/wiki/Mass-Effect-3-Tutorial:--Adding-Hair-to-the-Character-Creator)
+* [*advanced*] [Adding a Datapad and Message](https://github.com/ME3Tweaks/ME3Explorer/wiki/Tutorial:-Adding-a-Datapad-and-Message-to-Mass-Effect-3)
 
-## Advanced Tutorials
-
-
-**ME3**
-* [Adding Hair to the Character Creator](https://github.com/ME3Tweaks/ME3Explorer/wiki/Mass-Effect-3-Tutorial:--Adding-Hair-to-the-Character-Creator)
-* [Adding a Datapad and Message](https://github.com/ME3Tweaks/ME3Explorer/wiki/Tutorial:-Adding-a-Datapad-and-Message-to-Mass-Effect-3)
-
-## WIP tutorials
-* [Changing armor on characters with an existing asset](https://github.com/ME3Tweaks/ME3Explorer/wiki/Changing-armor-on-characters-with-an-existing-asset)
+**WIP**
+* [ME3 - Changing armor on characters with an existing asset](https://github.com/ME3Tweaks/ME3Explorer/wiki/Changing-armor-on-characters-with-an-existing-asset)
