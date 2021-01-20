@@ -1,3 +1,5 @@
+Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. Thankfully, it's not very complicated.
+
 On the menu: Plot Variables, Transitions and Conditionals.
 
 ## Plot variables
@@ -15,8 +17,14 @@ Of course, figuring out which plot variable corresponds to what is generally qui
 
 ![](https://i.imgur.com/pyz00p2.png)
 
-From a more technical perspective, the games use many different ways to access and modify the plot variables. We will go over some of those later.
+## Conditionals
 
-Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. Thankfully, it's not very complicated.
+## Transitions
+
+## Other ways to access or modify plot variables
+
+## Example: Garrus' Loyalty mission in ME2
+
+
 
 
