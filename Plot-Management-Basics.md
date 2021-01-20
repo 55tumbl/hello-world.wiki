@@ -1,6 +1,6 @@
-Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. Thankfully, it's not very complicated.
+Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. We will go over Plot variables, Conditionals and Transitions, look at some other ways the games use to access or modify plot variables, and finish with a small example of a quest.
 
-On the menu: Plot Variables, Transitions and Conditionals.
+This can also be useful if you are looking to edit your save files and willing to dig to find the relevant variables to modify.
 
 ## Plot variables
 
