@@ -1,7 +1,5 @@
 Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. We will go over Plot variables, Conditionals and Transitions, look at some other ways the games use to access or modify plot variables, and finish with a small example of a quest.
 
-This can also be useful if you are looking to edit your save files and willing to dig to find the relevant variables to modify.
-
 ## Plot variables
 
 * Plot variables are global variables that are always accessible by the game.
