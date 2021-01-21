@@ -46,7 +46,7 @@ In this other example, the conditional function `F63` does take an input paramet
 
 ![](https://i.imgur.com/6bQzXLm.png)
 
-Things looks a bit different in the **Conditionals Editor** for ME3, but the principle is the same. The conditional function `1397` will return TRUE if `Plot Int 10178` is not equal to 0 AND `Plot Bool 2118` is FALSE.
+Things looks a bit different in the **Conditionals Editor** for ME3, but the principle is the same. The conditional function `1397` will return TRUE if `Plot Int 10178` is not equal to 0 AND `Plot Bool 21118` is FALSE.
 
 ![](https://i.imgur.com/e5sp7HP.png)
 
