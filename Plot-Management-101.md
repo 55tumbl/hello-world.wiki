@@ -30,12 +30,14 @@ All conditional functions for the main game (excluding those added by DLCs) can 
     Mass Effect 2: PlotManager.pcc
     Mass Effect 3: Conditionals.cnd
 
-In ME1 and ME2, those files can be opened with **Package Editor*. Each conditional is named with the letter `F` followed by its index, and will be found under the group name `bioautoconditionals`. In ME3, the file should be opened with **Conditionals Editor**.
+In ME1 and ME2, those files can be opened with **Package Editor**. Each conditional is named with the letter `F` followed by its index, and will be found under the group name `bioautoconditionals`. In ME3, the file should be opened with **Conditionals Editor**.
 
-For example, in the figure below, we see a part of the definition of a planet where a small N7 assignment takes place in ME2. This object has a property `` with the value of `1237`. Hence, Shepard will be able to land on that planet if the Conditional 1237 returns TRUE.
+**Examples**
 
+In the figure below, we see a part of the definition of a planet where a small N7 assignment takes place in ME2. This object has a property `` with the value of `1237`. Hence, Shepard will be able to land on that planet if the Conditional 1237 returns TRUE.
+    
 ![](https://i.imgur.com/QJZ0wc6.png)
-
+    
 Looking at the corresponding conditional function `F1237` in **Package Editor**, we see that it will return TRUE if `Plot Bool 4419` is TRUE (the assignment is available), AND `Plot Bool 2738` is FALSE (the assignment has not yet been completed). 
 
 ![](https://i.imgur.com/cf9aDRT.png)
@@ -44,7 +46,7 @@ In this other example, the conditional function `F63` does take an input paramet
 
 ![](https://i.imgur.com/6bQzXLm.png)
 
-In the Conditionals Editor for ME3, it looks a bit different, but the principle is the same. Conditional will return TRUE if `Plot Int ` is not equal to 0 AND `Plot Bool ` is TRUE.
+Things looks a bit different in the **Conditionals Editor** for ME3, but the principle is the same. The conditional function `1397` will return TRUE if `Plot Int 10178` is not equal to 0 AND `Plot Bool 2118` is FALSE.
 
 ![](https://i.imgur.com/e5sp7HP.png)
 
