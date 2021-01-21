@@ -1,4 +1,4 @@
-Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. We will go over Plot variables, Conditionals and Transitions, look at some other ways the games use to access or modify plot variables, and finish with a small example of a quest.
+Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. We will go over Plot variables, Conditionals and Transitions, look at some ways the games use to access or modify plot variables, and finish with a small example of a quest.
 
 ## Plot variables
 
@@ -15,11 +15,25 @@ Of course, figuring out which plot variable corresponds to what is generally qui
 
 ![](https://i.imgur.com/pyz00p2.png)
 
+Since plot variables are used for many different things in the games, there are many types of objects that include a built-in system to check and/or modify plot variables. How it works precisely depends on the type of object. Very often, these make use of Conditionals and Transitions.
+
 ## Conditionals
+
+* Conditionals are functions that return TRUE or FALSE, depending on a sometimes complex combination of plot variables.
+* They can sometimes take an additional input parameter (or argument), for example to check whether `Plot Int 1234` is larger than a certain value.
+* Conditionals are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s).
+
+For example, in the figure below, we see a part of the definition of a planet where a small N7 assignment takes place in ME2. 
+
+All conditional functions for the main game (excluding those added by DLCs) can be found in the following files, under the name `BioAutoConditionals`. They can be looked at via **Package Editor**.
+
+    Mass Effect 1:
+    Mass Effect 2:
+    Mass Effect 3:
 
 ## Transitions
 
-## Other ways to access or modify plot variables
+## Accessing and modifying plot variables
 
 ## Example: Garrus' Loyalty mission in ME2
 
