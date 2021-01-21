@@ -54,15 +54,27 @@ Things looks a bit different in the **Conditionals Editor** for ME3, but the pri
 
 * Transitions are sets of rules that define modifications of the values of plot variables.
 * A transition can affect one or several distinct plot variables.
+* They can sometimes take an additional input parameter (or argument), of integer type, for example to increment `Plot Int 1234` by a certain amount.
 * Transitions are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s) or conditionals.
 
-All transitions for the main game (excluding those added by DLCs) can be found in the following files. 
+All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**.
 
-    Mass Effect 1: PlotManagerAuto.upk
+    Mass Effect 1: Packages\PlotManagerAuto.upk
     Mass Effect 2: Startup_INT.pcc
-    Mass Effect 3: SFXGameInfo.pcc
+    Mass Effect 3: SFXGameInfoSP_SF.pcc
 
 
+Most transitions use pretty basic rules.
+* For a `Plot Bool`, the transition can either set it to a value defined in the transition (TRUE or FALSE), or accept an input parameter (argument) so that the correponding plot bool is set to TRUE or FALSE depending on the value of the parameter (note the parameter is an integer, so 0 will set the plot Bool to FALSE, and 1 to TRUE).
+* For a `Plot Int`, the transition can either set it to a certain value or increment it by a certain value. Either way, the (increment) value can be set directly in the transition itself, or the transition can accept an input parameter (argument) which will define the output or increment value.
+
+**Examples**
+
+In ME1, some stores sell special items like Grenade/Medigel upgrades, or Manufacturer licenses. These items are considered 'Plot Items' and are defined in a specific table. In the figure below, we see that one of the properties of the "Medigel Upgrade V" is `c_transition` and has a value of `5622`.
+
+![](https://i.imgur.com/LKll7gI.png)
+
+Looking at the corresponding transition in **Plot Editor**, we see that this transition increments the . 
 
 ## Accessing and modifying plot variables
 
