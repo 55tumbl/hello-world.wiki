@@ -33,6 +33,8 @@ For example, in the figure below, we see a part of the definition of a planet wh
 
 Looking at the corresponding conditional function `F1237` in **Package Editor**, we see that it will return TRUE if `Plot Bool 4456` is TRUE (the assignment is available), AND `Plot Bool 1234` is FALSE (the assignment has not yet been completed). 
 
+In this other example, the conditional function `F1234` does take an input parameter (or argument), and will return TRUE if `Plot Int 1234` is larger than the provided parameter.
+
 ## Transitions
 
 ## Accessing and modifying plot variables
