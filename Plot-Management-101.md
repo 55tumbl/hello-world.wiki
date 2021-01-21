@@ -23,13 +23,15 @@ Since plot variables are used for many different things in the games, there are 
 * They can sometimes take an additional input parameter (or argument), for example to check whether `Plot Int 1234` is larger than a certain value.
 * Conditionals are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s).
 
-For example, in the figure below, we see a part of the definition of a planet where a small N7 assignment takes place in ME2. 
-
-All conditional functions for the main game (excluding those added by DLCs) can be found in the following files, under the name `BioAutoConditionals`. They can be looked at via **Package Editor**.
+All conditional functions for the main game (excluding those added by DLCs) can be found in the following files, under the group name `BioAutoConditionals`. Each conditional is named with the letter `F` followed by its index.
 
     Mass Effect 1:
     Mass Effect 2:
     Mass Effect 3:
+
+For example, in the figure below, we see a part of the definition of a planet where a small N7 assignment takes place in ME2. This object has a property `` with the value of `1237`. Hence, Shepard will be able to land on that planet if the Conditional 1237 returns TRUE.
+
+Looking at the corresponding conditional function `F1237` in **Package Editor**, we see that it will return TRUE if `Plot Bool 4456` is TRUE (the assignment is available), AND `Plot Bool 1234` is FALSE (the assignment has not yet been completed). 
 
 ## Transitions
 
