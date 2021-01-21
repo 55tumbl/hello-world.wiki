@@ -21,19 +21,32 @@ Since plot variables are used for many different things in the games, there are 
 
 * Conditionals are functions that return TRUE or FALSE, depending on a sometimes complex combination of plot variables.
 * They can sometimes take an additional input parameter (or argument), for example to check whether `Plot Int 1234` is larger than a certain value.
+* The conditional functions can also call other variables than the typical Plot Bool or Int.
 * Conditionals are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s).
 
-All conditional functions for the main game (excluding those added by DLCs) can be found in the following files, under the group name `BioAutoConditionals`. Each conditional is named with the letter `F` followed by its index.
+All conditional functions for the main game (excluding those added by DLCs) can be found in the following files. 
 
-    Mass Effect 1:
-    Mass Effect 2:
-    Mass Effect 3:
+    Mass Effect 1: PlotManager.u
+    Mass Effect 2: PlotManager.pcc
+    Mass Effect 3: Conditionals.cnd
+
+In ME1 and ME2, those files can be opened with **Package Editor*. Each conditional is named with the letter `F` followed by its index, and will be found under the group name `bioautoconditionals`. In ME3, the file should be opened with **Conditionals Editor**.
 
 For example, in the figure below, we see a part of the definition of a planet where a small N7 assignment takes place in ME2. This object has a property `` with the value of `1237`. Hence, Shepard will be able to land on that planet if the Conditional 1237 returns TRUE.
 
-Looking at the corresponding conditional function `F1237` in **Package Editor**, we see that it will return TRUE if `Plot Bool 4456` is TRUE (the assignment is available), AND `Plot Bool 1234` is FALSE (the assignment has not yet been completed). 
+![](https://i.imgur.com/QJZ0wc6.png)
 
-In this other example, the conditional function `F1234` does take an input parameter (or argument), and will return TRUE if `Plot Int 1234` is larger than the provided parameter.
+Looking at the corresponding conditional function `F1237` in **Package Editor**, we see that it will return TRUE if `Plot Bool 4419` is TRUE (the assignment is available), AND `Plot Bool 2738` is FALSE (the assignment has not yet been completed). 
+
+![](https://i.imgur.com/cf9aDRT.png)
+
+In this other example, the conditional function `F63` does take an input parameter (or argument). If the Conditional is called with an argument of `0`, it will return TRUE if `Plot Bool 21` is TRUE, but if the Conditional is called with an argument of `1`, it will return TRUE if `Plot Bool 22` is TRUE, etc.
+
+![](https://i.imgur.com/6bQzXLm.png)
+
+In the Conditionals Editor for ME3, it looks a bit different, but the principle is the same. Conditional will return TRUE if `Plot Int ` is not equal to 0 AND `Plot Bool ` is TRUE.
+
+![](https://i.imgur.com/e5sp7HP.png)
 
 ## Transitions
 
