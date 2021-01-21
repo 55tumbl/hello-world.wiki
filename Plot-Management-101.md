@@ -34,7 +34,7 @@ In ME1 and ME2, those files can be opened with **Package Editor**. Each conditio
 
 **Examples**
 
-In the figure below, we see a part of the definition of a planet where a small N7 assignment takes place in ME2. This object has a property `` with the value of `1237`. Hence, Shepard will be able to land on that planet if the Conditional 1237 returns TRUE.
+In the figure below, we see a part of the definition of a planet where a small N7 assignment takes place in ME2. This object has a property `PlanetLandCondition` with the value of `1237`. Hence, Shepard will be able to land on that planet if the Conditional 1237 returns TRUE.
     
 ![](https://i.imgur.com/QJZ0wc6.png)
     
