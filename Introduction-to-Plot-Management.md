@@ -57,7 +57,7 @@ Things looks a bit different in the **Conditionals Editor** for ME3, but the pri
 * They can sometimes take an additional input parameter (or argument), of integer type, for example to increment `Plot Int 1234` by a certain amount.
 * Transitions are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s) or conditionals.
 
-All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**.
+All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**. Transitions are found under "State Event Map".
 
     Mass Effect 1: Packages\PlotManagerAuto.upk
     Mass Effect 2: Startup_INT.pcc
@@ -74,7 +74,9 @@ In ME1, some stores sell special items like Grenade/Medigel upgrades, or Manufac
 
 ![](https://i.imgur.com/LKll7gI.png)
 
-Looking at the corresponding transition in **Plot Editor**, we see that this transition increments the . 
+Looking at the transition (aka State Event) in **Plot Editor**, we see that this transition affects two plot variables. It increments the `Plot Int 82` by 1 (Increment box is checked, Param box is not checked so ``New Value`` defines the increment amount), increasing the max number of Medigel doses Shepard can carry. And it sets `Plot Bool 6987` to TRUE, indicating that this upgrade has been bought and should no longer be available in store.
+
+![](https://i.imgur.com/Zx80ULP.png)
 
 ## Accessing and modifying plot variables
 
