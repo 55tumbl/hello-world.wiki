@@ -21,7 +21,7 @@ Since plot variables are used for many different things in the games, there are 
 
 * Conditionals are functions that return TRUE or FALSE, depending on a sometimes complex combination of plot variables.
 * They can sometimes take an additional input parameter (or argument), for example to check whether `Plot Int 1234` is larger than a certain value.
-* The conditional functions can also call other variables than the typical Plot Bool or Int.
+* In some cases, conditional functions may also call other variables than the typical Plot Bools or Ints.
 * Conditionals are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s).
 
 All conditional functions for the main game (excluding those added by DLCs) can be found in the following files. 
