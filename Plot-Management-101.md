@@ -52,6 +52,18 @@ Things looks a bit different in the **Conditionals Editor** for ME3, but the pri
 
 ## Transitions
 
+* Transitions are sets of rules that define modifications of the values of plot variables.
+* A transition can affect one or several distinct plot variables.
+* Transitions are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s) or conditionals.
+
+All transitions for the main game (excluding those added by DLCs) can be found in the following files. 
+
+    Mass Effect 1: PlotManagerAuto.upk
+    Mass Effect 2: Startup_INT.pcc
+    Mass Effect 3: SFXGameInfo.pcc
+
+
+
 ## Accessing and modifying plot variables
 
 ## Example: Garrus' Loyalty mission in ME2
