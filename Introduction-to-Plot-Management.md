@@ -78,6 +78,14 @@ Looking at the transition (aka State Event) in **Plot Editor**, we see that this
 
 ![](https://i.imgur.com/Zx80ULP.png)
 
+Other example, Legion conclusion. We search usage.
+
+![](https://i.imgur.com/zOpFawD.png)
+
+We look at the transition
+
+![](https://i.imgur.com/hU55l6E.png)
+
 ## Accessing and modifying plot variables
 
 ## Example: Garrus' Loyalty mission in ME2
