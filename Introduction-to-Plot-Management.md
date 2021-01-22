@@ -57,7 +57,7 @@ Things looks a bit different in the **Conditionals Editor** for ME3, but the pri
 * They can sometimes take an additional input parameter (or argument), of integer type, for example to increment `Plot Int 1234` by a certain amount.
 * Transitions are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s) or conditionals.
 
-All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**. Transitions are found under "State Event Map".
+All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**. Transitions are found under "State Event Map" tab.
 
     Mass Effect 1: Packages\PlotManagerAuto.upk
     Mass Effect 2: Startup_INT.pcc
@@ -67,6 +67,9 @@ All transitions for the main game (excluding those added by DLCs) can be found i
 Most transitions use pretty basic rules.
 * For a `Plot Bool`, the transition can either set it to a value defined in the transition (TRUE or FALSE), or accept an input parameter (argument) so that the correponding plot bool is set to TRUE or FALSE depending on the value of the parameter (note the parameter is an integer, so 0 will set the plot Bool to FALSE, and 1 to TRUE).
 * For a `Plot Int`, the transition can either set it to a certain value or increment it by a certain value. Either way, the (increment) value can be set directly in the transition itself, or the transition can accept an input parameter (argument) which will define the output or increment value.
+
+There are some more advanced uses of Transitions, but those are very rare in the games, except for Substates:
+* A `Substate` transition is identical to a regular transition on a `Plot Bool`, except that the affected `Plot Bool` is a given other `Plot Bools` as siblings, and one as Parent. The state of the Parent depends on the states of the children plot variables. We will see an example later.
 
 **Examples**
 
@@ -78,11 +81,11 @@ Looking at the transition (aka State Event) in **Plot Editor**, we see that this
 
 ![](https://i.imgur.com/Zx80ULP.png)
 
-Other example, Legion conclusion. We search usage.
+For another example, let's look at the plot variables that store the conclusion of Legion's loyalty mission in ME2. We saw previously that either `Plot Bool 757` or `Plot Bool 759` is set to TRUE is the heretics are destroyed or rewritten, respectively. Using the search function under the "Find Usages" tab in **Plot Editor**, we see that `Plot Bool 757` is affected by only one transition (793):
 
 ![](https://i.imgur.com/zOpFawD.png)
 
-We look at the transition
+The transition 793 is a `Substate` transition. It works exactly the same as a regular `Plot Bool` transition: `Plot Bool 757` is set to TRUE. But in addition, the form contains 3 additional fields: `Parent Index`, `Parent Type Or`, and `Sibling Indices`. The state of the Parent Bool will be updated depending on the new state of the target bool (757) and its siblings (here: 759). `Parent Type Or` being checked means that at least one of the children bools should be TRUE for the parent to be TRUE (otherwise, all children must be TRUE for the parent to be TRUE). In this case, since `Plot Bools 757 and 759` correspond to two mutually exclusive ways of concluding a mission, we can deduce that `Plot Bool 756` means the mission has been completed, no matter the outcome. 
 
 ![](https://i.imgur.com/hU55l6E.png)
 
