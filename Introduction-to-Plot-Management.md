@@ -77,7 +77,7 @@ In ME1, some stores sell special items like Grenade/Medigel upgrades, or Manufac
 
 ![](https://i.imgur.com/LKll7gI.png)
 
-Looking at the transition (aka State Event) in **Plot Editor**, we see that this transition affects two plot variables. It increments the `Plot Int 82` by 1 (Increment box is checked, Param box is not checked so ``New Value`` defines the increment amount), increasing the max number of Medigel doses Shepard can carry. And it sets `Plot Bool 6987` to TRUE, indicating that this upgrade has been bought and should no longer be available in store.
+Looking at the transition (aka State Event) `5622` in **Plot Editor**, we see that it affects two plot variables. It increments the `Plot Int 82` by 1 (`Increment` is checked, `Use Param` is not, so `New Value` defines the increment amount), increasing the max number of Medigel doses Shepard can carry. And it sets `Plot Bool 6987` to TRUE, indicating that this upgrade has been bought and should no longer be available in store.
 
 ![](https://i.imgur.com/Zx80ULP.png)
 
