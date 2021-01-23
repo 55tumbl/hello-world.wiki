@@ -69,7 +69,7 @@ Most transitions use pretty basic rules.
 * For a `Plot Int`, the transition can either set it to a certain value or increment it by a certain value. Either way, the (increment) value can be set directly in the transition itself, or the transition can accept an input parameter (argument) which will define the output or increment value.
 
 There are some more advanced uses of Transitions, but those are very rare in the games, except for Substates:
-* A `Substate` transition is identical to a regular transition on a `Plot Bool`, except that the affected `Plot Bool` is a given other `Plot Bools` as siblings, and one as Parent. The state of the Parent depends on the states of the children plot variables. We will see an example later.
+* A `Substate` transition is identical to a regular transition on a `Plot Bool`, except that the affected `Plot Bool` is given a disfunctional family: one parent bool, and one or several siblings. The state of the Parent depends on the states of the children plot variables. We will see an example later.
 
 **Examples**
 
