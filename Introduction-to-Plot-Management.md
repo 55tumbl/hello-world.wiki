@@ -81,11 +81,13 @@ Looking at the transition (aka State Event) in **Plot Editor**, we see that this
 
 ![](https://i.imgur.com/Zx80ULP.png)
 
-For another example, let's look at the plot variables that store the conclusion of Legion's loyalty mission in ME2. We saw previously that either `Plot Bool 757` or `Plot Bool 759` is set to TRUE is the heretics are destroyed or rewritten, respectively. Using the search function under the "Find Usages" tab in **Plot Editor**, we see that `Plot Bool 757` is affected by only one transition (793):
+For another example, let's look at the plot variables that store the conclusion of Legion's loyalty mission in ME2. We saw previously that either `Plot Bool 757` or `Plot Bool 759` is set to TRUE if the heretics are destroyed or rewritten, respectively. Using the search function under the "Find Usages" tab in **Plot Editor**, we see that `Plot Bool 757` is affected by only one transition (793):
 
 ![](https://i.imgur.com/zOpFawD.png)
 
 The transition 793 is a `Substate` transition. It works exactly the same as a regular `Plot Bool` transition: `Plot Bool 757` is set to TRUE. However, the form contains 3 additional fields: `Parent Index`, `Parent Type Or`, and `Sibling Indices`. The state of the Parent Bool will be updated depending on the new state of the target bool (757) and its siblings (here: 759). `Parent Type Or` being checked means that at least one of the children bools should be TRUE for the parent to be TRUE (otherwise, all children must be TRUE for the parent to be TRUE). In this case, since `Plot Bools 757 and 759` correspond to two mutually exclusive ways of concluding a mission, we can deduce that `Plot Bool 756` means the mission has been completed, no matter the outcome. 
+
+Importantly, we don't talk about `Plot Bool 758`. We *never* talk about `Plot Bool 758`.
 
 ![](https://i.imgur.com/hU55l6E.png)
 
