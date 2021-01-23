@@ -87,9 +87,9 @@ For another example, let's look at the plot variables that store the conclusion 
 
 The transition 793 is a `Substate` transition. It works exactly the same as a regular `Plot Bool` transition: `Plot Bool 757` is set to TRUE. However, the form contains 3 additional fields: `Parent Index`, `Parent Type Or`, and `Sibling Indices`. The state of the Parent Bool will be updated depending on the new state of the target bool (757) and its siblings (here: 759). `Parent Type Or` being checked means that at least one of the children bools should be TRUE for the parent to be TRUE (otherwise, all children must be TRUE for the parent to be TRUE). In this case, since `Plot Bools 757 and 759` correspond to two mutually exclusive ways of concluding a mission, we can deduce that `Plot Bool 756` means the mission has been completed, no matter the outcome. 
 
-Importantly, we don't talk about `Plot Bool 758`. We *never* talk about `Plot Bool 758`.
-
 ![](https://i.imgur.com/hU55l6E.png)
+
+Importantly, we don't talk about `Plot Bool 758`. We *never* talk about `Plot Bool 758`!
 
 ## Accessing and modifying plot variables
 
