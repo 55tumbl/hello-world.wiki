@@ -93,6 +93,11 @@ Importantly, we don't talk about `Plot Bool 758`. We *never* talk about `Plot Bo
 
 ## Accessing and modifying plot variables
 
+There are many aspects of the games that require accessing/modifying plot variables, and thus there are many ways in which the games do so. We saw in the previous examples that several classes/objects have built in way to check plot variables (like the `PlanetLandCondition`) or to modify them (like the `c_transition` property in the `PlotItems` table. I will not try to be exhaustive, but it should be more easy figure it out, knowing what things like `State`, `Condition(al)`, or `Transition` actually mean. Sometimes, classes include functions that access plot variables in more complex ways like in the example below. Overall, tracking all things in the game that access or modify a given plot variable can be very difficult.
+
+![](https://i.imgur.com/JOXnu2O.png)
+
+
 ## Example: Garrus' Loyalty mission in ME2
 
 
