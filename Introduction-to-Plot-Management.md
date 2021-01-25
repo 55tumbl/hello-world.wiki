@@ -99,7 +99,7 @@ There are many aspects of the games that require accessing/modifying plot variab
 
 ![](https://i.imgur.com/JOXnu2O.png)
 
-Overall, tracking all things in the game that access or modify a given plot variable can be very difficult. I will go in some more detail about how two important systems in the games (dialogs and sequences) can access plot variables.
+Overall, tracking all things in the game that access or modify a given plot variable can be very difficult. I will go in some more detail about how two important systems in the games (dialogs and sequences) can work with plot variables.
 
 **Plot variables in Dialogs**
 
