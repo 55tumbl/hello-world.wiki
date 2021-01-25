@@ -89,7 +89,9 @@ The transition 793 is a `Substate` transition. It works exactly the same as a re
 
 ![](https://i.imgur.com/hU55l6E.png)
 
-Importantly, we don't talk about `Plot Bool 758`. We *never* talk about `Plot Bool 758`!
+Importantly, we don't talk about `Plot Bool 758`.
+
+We *never* talk about `Plot Bool 758`!
 
 ## Accessing and modifying plot variables
 
