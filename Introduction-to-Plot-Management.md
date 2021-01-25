@@ -95,7 +95,7 @@ We *never* talk about `Plot Bool 758`!
 
 ## Accessing and modifying plot variables
 
-There are many aspects of the games that require accessing/modifying plot variables, and thus the games have many ways to do so. We saw in the previous examples that several classes/objects have built-in properties to check plot variables (e.g. the `PlanetLandCondition`) or to modify them (e.g. the `c_transition` property in the `PlotItems` table). I will not try to be exhaustive, but it should now be more easy figure it out, knowing what things like `State`, `Condition(al)`, or `Transition` actually mean. Sometimes, classes include functions that directly access plot variables, like in the example below. 
+There are many aspects of the games that require accessing/modifying plot variables, and thus the games have many ways to do so. We saw in the previous examples that several classes/objects have built-in properties to check plot variables (e.g. the `PlanetLandCondition`) or to modify them (e.g. the `c_transition` property in the `PlotItems` table). I will not try to be exhaustive, but it should now be more easy figure it out, knowing what things like `State`, `Condition(al)`, or `Transition` actually mean. Sometimes, classes include functions that directly access plot variables in custom fashion, like in the example below. 
 
 ![](https://i.imgur.com/JOXnu2O.png)
 
