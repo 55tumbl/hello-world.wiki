@@ -103,6 +103,10 @@ Overall, tracking all things in the game that access or modify a given plot vari
 
 **Plot variables in Dialogs**
 
+![](https://i.imgur.com/YFdcPbJ.png)
+
+![](https://i.imgur.com/S9p6qcl.png)
+
 **Plot variables in Sequences**
 
 ## Example: Legion's Loyalty mission in ME2
