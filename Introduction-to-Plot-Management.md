@@ -107,6 +107,8 @@ Overall, tracking all things in the game that access or modify a given plot vari
 
 ![](https://i.imgur.com/S9p6qcl.png)
 
+Note that the Plot Check can also be done directly on a `Plot Bool` instead of a Conditional. In that case, the index of the `Plot Bool` itself should be given, and the Conditional Parameter must be set to `0` or `1`, if the dialog option should be available when the `Plot Bool` is FALSE or TRUE, respectively (thanks b.).
+
 **Plot variables in Sequences**
 
 ## Example: Legion's Loyalty mission in ME2
