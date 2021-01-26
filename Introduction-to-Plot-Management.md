@@ -111,11 +111,11 @@ The example below corresponds to a part of the dialog during the conflict betwee
 
 After clicking on a dialog node (here: R11), the right side panel of the figure above shows the definition of the Plot Check and Plot Transition, which is mostly straigthforward. Both the Conditional and the Transition are called by their respective index, and can be given an optional input parameter. If the Conditional/Transition do not take an input parameter, this value will usually be set to `-1` here (although, to be sure, it is better to actually have a look at what the Conditional/Transition does). Note that the Plot Check can also be done directly on a `Plot Bool` instead of a Conditional. In that case, the index of the `Plot Bool` itself should be given, and the Conditional Parameter must be set to `0` or `1`, if the dialog option should be available when the `Plot Bool` is FALSE or TRUE, respectively (thanks b.).
 
-We can check in the Conditional `408`, what is the requirement for the Intimidate option to be available. The function does not depend on an Argument, and will return true if the IntimidateSkill (or Renegade score) is larger than, or equal to, `Plot Int 598`, which was defined previously somewhere else and corresponds to the threshold value to pass a very difficult Renegade check. Note that this example also shows how Conditionals can sometimes call other variables than the typical Global/Plot ones.
+We can look at Conditional `408`, to see what is the requirement for the Intimidate option to be available. The function does not depend on an Argument, and will return true if the IntimidateSkill (related to the Renegade score) is larger than, or equal to, `Plot Int 592`, which was defined previously somewhere else and corresponds to the threshold value to pass a very difficult Renegade check. Note that this example also shows how Conditionals can sometimes call other variables than the typical Global/Plot ones.
 
 ![](https://i.imgur.com/S9p6qcl.png)
 
-I will let the reader try to guess or figure out what the Transitions 1471 (support Legion), 1472 (support Tali), and 1473 (Charm/Intimidate), actually do and why/how they differ. Note that the Charm/Initmidate options also automatically trigger Transitions 4367/4371 in the following dialog node.
+I will let the reader try to guess or figure out what the Transitions 1471 (support Legion), 1472 (support Tali), and 1473 (Charm/Intimidate), actually do and why/how they differ. Note that the Charm/Intimidate options also automatically trigger Transitions 4367/4371 in the following dialog node.
 
 
 **Plot variables in Sequences**
