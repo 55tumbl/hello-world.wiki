@@ -115,7 +115,7 @@ We can look at Conditional `408`, to see what is the requirement for the Intimid
 
 ![](https://i.imgur.com/S9p6qcl.png)
 
-I will let the reader try to guess or figure out what the Transitions 1471 (support Legion), 1472 (support Tali), and 1473 (Charm/Intimidate), actually do and why/how they differ. Note that the Charm/Intimidate options also automatically trigger Transitions 4367/4371 in the following dialog node.
+I will let the reader try figure out what the Transitions 1471 (support Legion), 1472 (support Tali), and 1473 (Charm/Intimidate), actually do and why/how they differ. Note that the Charm/Intimidate options also automatically trigger Transitions 4367/4371 in the following dialog node.
 
 
 **Plot variables in Sequences**
