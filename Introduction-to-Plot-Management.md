@@ -95,11 +95,11 @@ We *never* talk about `Plot Bool 758`!
 
 ## Accessing and modifying plot variables
 
-There are many aspects of the games that require accessing/modifying plot variables, and thus the games have many ways to do so. We saw in the previous examples that several classes/objects have built-in properties to check plot variables (e.g. the `PlanetLandCondition`) or to modify them (e.g. the `c_transition` property in the `PlotItems` table). I will not try to be exhaustive, but it should now be more easy figure it out, knowing what things like `State`, `Condition(al)`, or `Transition` actually mean. Sometimes, classes include functions that directly access plot variables in their own custom ways, like in the example below. 
+There are many aspects of the games that require accessing/modifying plot variables, and thus the games have many ways to do so. We saw in the previous examples that several classes/objects have built-in properties to check plot variables (e.g. the `PlanetLandCondition`) or to modify them (e.g. the `c_transition` property in the `PlotItems` table). I will not try to be exhaustive, but it should now be more easy figure it out, knowing what things like `State`, `Condition(al)`, or `Transition` actually mean. Sometimes, classes include functions that directly access plot variables in their own custom ways, like in the example below. In consequence, tracking all things in the game that access or modify a given plot variable can be very difficult.
 
 ![](https://i.imgur.com/JOXnu2O.png)
 
-Overall, tracking all things in the game that access or modify a given plot variable can be very difficult. I will go in some more detail about how two important systems in the games (dialogs and sequences) can work with plot variables.
+I will go in some more detail about how two important systems in the games (dialogs and sequences) can work with plot variables.
 
 **Plot variables in Dialogs**
 
