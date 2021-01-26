@@ -103,11 +103,19 @@ Overall, tracking all things in the game that access or modify a given plot vari
 
 **Plot variables in Dialogs**
 
+In **Dialog Editor**, a dialog is visualized as a series of boxes (or nodes) representing consecutive replies, alternatively from the player and one or more NPCs. Given the branching nature of dialogs in the games, thoses boxes can often have multiple output links, corresponding to different replies available to Shepard, or different possible reactions of the NPCs. To make these options depend on previous events, dialogs require checking plot variables. And to influence future events (e.g. unlocking a quest) dialogs require modifying plot variables.
+
+The example below corresponds to a part of the dialog during the conflict between Legion and Tali on the Normandy. The bickering between the two squadmates ends on node `E8` with a line from Legion, and Shepard has then 4 different reply options. The global view of the dialog on the left side panel already shows whether a node is assigned a Conditional and/or a Transition. The options to Charm (R8) or Intimidate (R11) come with both a Conditional (i.e. these options will only be available under certain plot-related conditions) and a Transition (i.e. choosing these options will affect some plot variables). The options to support Legion (R17), or to support Tali (R21) come with a Transition but no Conditional, meaning that they will always be available.
+
 ![](https://i.imgur.com/YFdcPbJ.png)
+
+After clicking on a dialog node (here: R11), the right side panel of the figure above shows the definition of the Plot Check and Plot Transition, which is mostly straigthforward. Both the Conditional and the Transition are called by their respective index, and can be given an optional input parameter. If the Conditional/Transition do not take an input parameter, this value will usually be set to `-1` here (although, to be sure, it is better to actually have a look at what the Conditional/Transition does). Note that the Plot Check can also be done directly on a `Plot Bool` instead of a Conditional. In that case, the index of the `Plot Bool` itself should be given, and the Conditional Parameter must be set to `0` or `1`, if the dialog option should be available when the `Plot Bool` is FALSE or TRUE, respectively (thanks b.).
+
+We can check in the Conditional `408`, what is the requirement for the Intimidate option to be available. The function does not depend on an Argument, and will return true if the IntimidateSkill (or Renegade score) is larger than, or equal to, `Plot Int 598`, which was defined previously somewhere else and corresponds to the threshold value to pass a very difficult Renegade check. Note that this example also shows how Conditionals can sometimes call other variables than the typical Global/Plot ones.
 
 ![](https://i.imgur.com/S9p6qcl.png)
 
-Note that the Plot Check can also be done directly on a `Plot Bool` instead of a Conditional. In that case, the index of the `Plot Bool` itself should be given, and the Conditional Parameter must be set to `0` or `1`, if the dialog option should be available when the `Plot Bool` is FALSE or TRUE, respectively (thanks b.).
+
 
 **Plot variables in Sequences**
 
