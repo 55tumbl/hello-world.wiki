@@ -122,7 +122,7 @@ I will let the reader try figure out what the Transitions 1471 (support Legion),
 
 Sequences control a lot of the dynamic behavior of the various game objects, and therefore frequently interact with plot variables. Among the building blocks from which Sequences are created, several are directly related to plot management. We can find all these building blocks in the left sidebar of **Sequence Editor**:
 
-![](https://i.imgur.com/8HDS8WZ.png)
+![](https://i.imgur.com/3CgHzbi.png)
 
 
 ## Example: Legion's Loyalty mission in ME2
