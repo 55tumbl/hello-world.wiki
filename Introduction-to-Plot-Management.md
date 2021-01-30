@@ -1,4 +1,4 @@
-Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. We will go over Plot variables, Conditionals and Transitions, look at some ways the games use to access or modify plot variables, and finish with a small example of a quest.
+Any mod that aims at adding or modifying things that depend on other things that happened somewhere else will at some point have to deal with plot variables. We will go over Plot variables, Conditionals and Transitions, and have a look at some ways the games use to access or modify plot variables.
 
 ## Plot variables
 
@@ -57,7 +57,7 @@ Things looks a bit different in the **Conditionals Editor** for ME3, but the pri
 * They can sometimes take an additional input parameter (or argument), of integer type, for example to increment `Plot Int 1234` by a certain amount.
 * Transitions are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s) or conditionals.
 
-All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**. Transitions are found under "State Event Map" tab.
+All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**. Transitions are found under "State Event Map" tab. Note that these files contain other interesting data, notably the definitions of Quests (which I will not be adressing in this tutorial).
 
     Mass Effect 1: Packages\PlotManagerAuto.upk
     Mass Effect 2: Startup_INT.pcc
