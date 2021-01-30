@@ -106,7 +106,7 @@ I will go in some more detail about how two important systems in the games (dial
 
 In **Dialog Editor**, a dialog is visualized as a series of boxes (or nodes) representing consecutive replies, alternatively from the player and one or more NPCs. Given the branching nature of dialogs in the games, thoses boxes can often have multiple output links, corresponding to different replies available to Shepard, or different possible reactions of the NPCs. To make these options depend on previous events, dialogs require checking plot variables. And to influence future events (e.g. unlocking a quest) dialogs require modifying plot variables.
 
-The example below corresponds to a part of the dialog during the conflict between Legion and Tali on the Normandy in ME2. The bickering between the two squadmates ends on node `E8` with a line from Legion, and Shepard has then 4 different reply options. The global view of the dialog on the left side panel already shows whether a node is assigned a Conditional and/or a Transition. The options to Charm (R8) or Intimidate (R11) come with both a Conditional (i.e. these options will only be available under certain plot-related conditions) and a Transition (i.e. choosing these options will affect some plot variables). The options to support Legion (R17), or to support Tali (R21) come with a Transition but no Conditional, meaning that they will always be available.
+The example below corresponds to a part of the dialog during the conflict between Legion and Tali on the Normandy in ME2. The bickering between the two squadmates ends on node `E8` with a line from Legion, and Shepard has then 4 different reply options. The global view of the dialog on the left side panel already shows whether a node is assigned a Conditional and/or a Transition. The options to Charm (R8) or Intimidate (R11) come with both a Conditional (i.e. these options will only be available under certain plot-related conditions) and a Transition (i.e. choosing these options will affect some plot variables). Note how these options also automatically trigger other Transitions (4367 or 4371) via the next dialog node. The options to support Legion (R17), or to support Tali (R21) come with a Transition but no Conditional, meaning that they will always be available.
 
 ![](https://i.imgur.com/YFdcPbJ.png)
 
@@ -116,7 +116,7 @@ We can look at Conditional `408`, to see what is the requirement for the Intimid
 
 ![](https://i.imgur.com/S9p6qcl.png)
 
-I will let the reader try figure out what the Transitions 1471 (support Legion), 1472 (support Tali), and 1473 (Charm/Intimidate), actually do and why/how they differ. Note how the Charm/Intimidate options also automatically trigger Transitions 4367/4371 via the next dialog node.
+I will let the reader try figure out what the Transitions 1471 (support Legion), 1472 (support Tali), and 1473 (Charm/Intimidate), actually do and why/how they differ. 
 
 
 ### Plot variables in Sequences
