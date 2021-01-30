@@ -132,6 +132,10 @@ The names of the available actions are self-explanatory:
 
 Note that all these plot-related sequence objects have the property `m_nIndex`, which is used to define the index of the plot variable, or conditional, or transition, depending on the type of object.
 
+![](https://i.imgur.com/dgxxeF3.png)
+
+![](https://i.imgur.com/IFK6c3M.png)
+
 ## Quest example: Legion's Loyalty mission in ME2
 
 
