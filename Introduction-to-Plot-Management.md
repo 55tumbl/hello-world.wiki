@@ -132,7 +132,13 @@ The names of the available actions are self-explanatory:
 
 Note that all these plot-related sequence objects have the property `m_nIndex`, which is used to define the index of the plot variable, or conditional, or transition, depending on the type of object.
 
+In the example below, the Transition `789` will be triggered (with a parameter/argument of 2), right before finishing the sequence. But only if `Plot Bool 123` is TRUE, and Conditional `456` returns TRUE as well.
+
 ![](https://i.imgur.com/dgxxeF3.png)
+
+Sequences also give the possibility to use plot variables directly, via the sequence variables `BioSeqVar_StoryManagerBool` (and -Int and -Float). The sequence variables also refer to the proper Plot variables via their `m_nIndex` property. But other than that, they behave as regular Bool, Int, etc variables in the sequence, and can be linked as variable input/output to any appropriate sequence object.
+
+For example, in the figure below, the sequence checks that `Plot Int 12345` is at least equal to 1, and otherwise sets that Plot Int to 1. Then it checks that the same `Plot Int 12345` is smaller or equal to 5, and otherwise sets that Plot Int to 5. Finally the `Plot Int 12345` is given as Input to a `SeqAct_Switch`, so as to continue the sequence in 5 different possible ways, depending on the value of the Plot Int (which is now necessarily between 1 and 5).
 
 ![](https://i.imgur.com/IFK6c3M.png)
 
