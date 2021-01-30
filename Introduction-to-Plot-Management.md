@@ -128,7 +128,7 @@ Sequences control a lot of the dynamic behavior of the various game objects, and
 The names of the available actions are self-explanatory:
 * `BioSeqAct_PMCheckConditional` will follow the output "True" if the conditional function (referred to via its index in the property `m_nIndex`) returns TRUE, and follow the output "False" otherwise.
 * `BioSeqAct_PMCheckState` will follow the output "True" if the `Plot Bool` (referred to via its index in the property `m_nIndex`) is TRUE, and follow the output "False" otherwise.
-* `BioSeqAct_PMExecuteConsequence`: I didn't mention Consequences in this tutorial as they don't directly interact with plot variables. Consequences are a system to award XP, credits, etc (for finishing a quest or doing certain actions), which is used in ME1, but afaik not in the other games. 
+* `BioSeqAct_PMExecuteConsequence`: I didn't mention Consequences in this tutorial as they usually don't interact with plot variables. Consequences are a system to award XP, credits, etc (for finishing a quest or doing certain actions), which is used in ME1, but afaik not in the other games. 
 * `BioSeqAct_PMExecuteTransition`: Executes the transision (referred to via its index in the property `m_nIndex`).
 
 Note that all these plot-related sequence objects have the property `m_nIndex`, which is used to define the index of the plot variable, or conditional, or transition, depending on the type of object.
