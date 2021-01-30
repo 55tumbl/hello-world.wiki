@@ -57,12 +57,13 @@ Things looks a bit different in the **Conditionals Editor** for ME3, but the pri
 * They can sometimes take an additional input parameter (or argument), of integer type, for example to increment `Plot Int 1234` by a certain amount.
 * Transitions are referred to via their index (a positive integer), which should not be confused with the index of the related plot variable(s) or conditionals.
 
-All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**. Transitions are found under "State Event Map" tab. Note that these files contain other interesting data, notably the definitions of Quests (which I will not be adressing in this tutorial).
+All transitions for the main game (excluding those added by DLCs) can be found in the following files. The transitions and other plot-related elements contained in those files can be looked at with the **Plot Editor**. Transitions are found under "State Event Map" tab.
 
     Mass Effect 1: Packages\PlotManagerAuto.upk
     Mass Effect 2: Startup_INT.pcc
     Mass Effect 3: SFXGameInfoSP_SF.pcc
 
+Note that these files contain other interesting data that can be viewed with the **Plot Editor**. In particular, you will find the definition of all Quests, with their various Goals and Tasks and associated plot variables. But this is quite an intricate system, so it will have to fall outside the scope of this tutorial.
 
 Most transitions use pretty basic rules.
 * For a `Plot Bool`, the transition can either set it to a value defined in the transition (TRUE or FALSE), or accept an input parameter (argument) so that the correponding plot bool is set to TRUE or FALSE depending on the value of the parameter (note the parameter is an integer, so 0 will set the plot Bool to FALSE, and 1 to TRUE).
@@ -95,7 +96,7 @@ We *never* talk about `Plot Bool 758`!
 
 ## Accessing and modifying plot variables
 
-There are many aspects of the games that require accessing/modifying plot variables, and thus the games have many ways to do so. We saw in the previous examples that several classes/objects have built-in properties to check plot variables (e.g. the `PlanetLandCondition`) or to modify them (e.g. the `c_transition` property in the `PlotItems` table). I will not try to be exhaustive, but it should now be more easy figure it out, knowing what things like `State`, `Condition(al)`, or `Transition` actually mean. Sometimes, classes include functions that directly access plot variables in their own custom ways, like in the example below. In consequence, tracking all things in the game that access or modify a given plot variable can be very difficult.
+There are many aspects of the games that require accessing/modifying plot variables, and thus the games have many ways to do so. We saw in the previous examples that several classes/objects have built-in properties to check plot variables (e.g. the `PlanetLandCondition`) or to modify them (e.g. the `c_transition` property in the `PlotItems` table). I will not try to be exhaustive, but it should now be more easy figure it out, knowing what things like `State`, `Conditional`, or `Transition` actually mean. Sometimes, classes include functions that directly access plot variables in their own custom ways, like in the example below. In consequence, tracking all things in the game that access or modify a given plot variable can be very difficult.
 
 ![](https://i.imgur.com/JOXnu2O.png)
 
@@ -142,8 +143,6 @@ Sequences also give the possibility to use plot variables directly, via the sequ
 For example, in the figure below, the sequence checks that `Plot Int 12345` is at least equal to 1, and otherwise sets that Plot Int to 1. Then it checks that the same `Plot Int 12345` is smaller or equal to 5, and otherwise sets that Plot Int to 5. Finally the `Plot Int 12345` is given as Input to a `SeqAct_Switch`, so as to continue the sequence in 5 different possible ways, depending on the value of the Plot Int (which is now necessarily between 1 and 5).
 
 ![](https://i.imgur.com/IFK6c3M.png)
-
-## Quest example: Legion's Loyalty mission in ME2
 
 
 
