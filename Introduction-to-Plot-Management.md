@@ -101,7 +101,8 @@ There are many aspects of the games that require accessing/modifying plot variab
 
 I will go in some more detail about how two important systems in the games (dialogs and sequences) can work with plot variables.
 
-**Plot variables in Dialogs**
+### Plot variables in Dialogs
+
 
 In **Dialog Editor**, a dialog is visualized as a series of boxes (or nodes) representing consecutive replies, alternatively from the player and one or more NPCs. Given the branching nature of dialogs in the games, thoses boxes can often have multiple output links, corresponding to different replies available to Shepard, or different possible reactions of the NPCs. To make these options depend on previous events, dialogs require checking plot variables. And to influence future events (e.g. unlocking a quest) dialogs require modifying plot variables.
 
@@ -118,7 +119,7 @@ We can look at Conditional `408`, to see what is the requirement for the Intimid
 I will let the reader try figure out what the Transitions 1471 (support Legion), 1472 (support Tali), and 1473 (Charm/Intimidate), actually do and why/how they differ. Note how the Charm/Intimidate options also automatically trigger Transitions 4367/4371 via the next dialog node.
 
 
-**Plot variables in Sequences**
+### Plot variables in Sequences
 
 Sequences control a lot of the dynamic behavior of the various game objects, and therefore frequently interact with plot variables. Among the building blocks from which Sequences are created, several are directly related to plot management. We can find all these building blocks in the left sidebar of **Sequence Editor**:
 
