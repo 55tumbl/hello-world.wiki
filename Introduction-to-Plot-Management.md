@@ -142,6 +142,10 @@ For example, in the figure below, the sequence checks that `Plot Int 12345` is a
 
 ![](https://i.imgur.com/IFK6c3M.png)
 
+## Conclusion
 
+That's it folks! Now you can practically go make your own perfect ending.
 
+Some completely irrelevant recommended reading about plot stuff: [here](http://tylervigen.com/old-version.html) and 
+ 
 
