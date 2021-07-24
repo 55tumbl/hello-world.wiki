@@ -27,3 +27,6 @@ For LE1 (legendary edition), the 2DA tables for the Bring Down the Sky DLC are s
 
 However, not all of the 2DA groups are edited by that DLC. For example, if we wanted to edit the Equipment 2DA tables, we'll be very sorry to realize that there is no ``BIOG_2DA_UNC_Equipment_X.pcc``. No matter, we'll just copy ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` (for example), and rename it ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc`` (and we'll have a bit more work later on, but that's ok).
 
+**1c) We pick the 2DA tables we want to modify.**
+
+**1d) We get the names right, except when people get too chummy.**
