@@ -18,6 +18,7 @@ We'll detail and illustrate those steps by creating a simple mod that tells the 
 ![](https://i.imgur.com/ayGPIT9.png)
 ![](https://i.imgur.com/e6BS0pd.png)
 
+
 **1b) We create our new 2DA DLC package file.**
 The easiest way to do so (at least when writing this guide) is to start from an existing 2DA package file.
 
@@ -27,6 +28,17 @@ For LE1 (legendary edition), the 2DA tables for the Bring Down the Sky DLC are s
 
 However, not all of the 2DA groups are edited by that DLC. For example, if we wanted to edit the Equipment 2DA tables, we'll be very sorry to realize that there is no ``BIOG_2DA_UNC_Equipment_X.pcc``. No matter, we'll just copy ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` (for example), and rename it ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc`` (and we'll have a bit more work later on, but that's ok).
 
+
+
 **1c) We pick the 2DA tables we want to modify.**
+
+We want to leave in our package file only the tables that we are modifying. So, depending on how we created the package, we may have:
+
+- Additional tables: in that case, we use the right-click option to "Trash entry and children".
+
+![](https://i.imgur.com/BEE1Q89.png)
+
+- Missing tables (for example, if we started from ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` to create ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc``): in that case, we can drag and drop the table export from Engine.pcc.
+
 
 **1d) We get the names right, assuming people do not get too chummy.**
