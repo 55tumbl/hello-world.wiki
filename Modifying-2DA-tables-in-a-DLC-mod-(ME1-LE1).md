@@ -11,6 +11,16 @@ The three main steps consist in:
 
 We'll detail and illustrate those steps by creating a simple mod that tells the player where Earth is, and where it isn't. This will hopefully make taking Earth back slightly easier when push will come to shove.
 
+## **STEP 1. Creating the necessary package files and exports.**
 
+**1a) We create a new DLC Starter Kit using Mod Manager.**
 
+![](https://i.imgur.com/ayGPIT9.png)
+![](https://i.imgur.com/e6BS0pd.png)
 
+**1b) We create our new 2DA DLC package file.**
+The easiest way to do so (at least when writing this guide) is to start from an existing 2DA package file.
+
+- For ME1 (original game), all the 2DAs are duplicated in separate files in the 2DA directory. So we can just copy 
+
+- For LE1 (legendary edition), the 2DA tables for the Bring Down the Sky DLC are still in separate files in the main CookedPCConsole folder. They are named BIOG_2DA_UNC_something_X.pcc (where "something" is the group of 2DA tables, e.g. "GalaxyMap").
