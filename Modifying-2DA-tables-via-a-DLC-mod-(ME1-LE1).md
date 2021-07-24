@@ -32,7 +32,9 @@ However, not all of the 2DA groups are edited by that DLC. For example, if we wa
 
 **1c) We pick the 2DA tables we want to modify.**
 
-We want to leave in our package file only the tables that we are modifying. So, depending on how we created the package, we may have:
+We want to leave in our package file only the tables that we are modifying. Note that it may or may not be absolutely necessary, but is probably better to keep one file for each group of 2DA tables. In the figure below, we see that the ``GalaxyMap`` group contains several tables (e.g. ``Cluster``, ``Planet``, etc). If we also wanted to modify tables in the Equipment group, we'd make a separate file. Here we only want to modify ``GalaxyMap_PlotPlanet``, which defines the trackers on the galaxy map, so we'll get rid of the others.
+
+More generally, depending on how we created the package, we may have:
 
 - Additional tables: in that case, we use the right-click option to "Trash entry and children".
 
