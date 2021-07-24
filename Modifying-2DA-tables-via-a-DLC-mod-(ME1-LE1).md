@@ -45,3 +45,14 @@ More generally, depending on how we created the package, we may have:
 ![](https://i.imgur.com/NETKeGf.png)
 
 **1d) We get the names right, assuming people do not get too chummy.**
+
+Now we have something that looks like this.
+
+![](https://i.imgur.com/DqmxBQj.png)
+
+There are two things that we must be careful to name correctly.
+
+- The little folder (export 8) must have the same name as the package file. It's not the case in the example, so we go in the ``Names`` tab, we find the name of that folder and we use the right-click option to Edit the name, and correct it as in the figure below.
+
+![](https://i.imgur.com/uAmo9js.png)
+
