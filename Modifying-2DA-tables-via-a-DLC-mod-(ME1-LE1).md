@@ -20,7 +20,7 @@ We'll detail and illustrate those steps by creating a simple mod that tells the 
 
 
 **1b) We create our new 2DA DLC package file.**
-The easiest way to do so (at least when writing this guide) is to start from an existing 2DA package file.
+The easiest way to do so (at least afaik when writing this guide) is to start from an existing 2DA package file.
 
 For ME1 (original game), all the 2DAs are duplicated in separate files in the ``CookedPC/Packages/2DAs`` directory. So we can just copy the one we want to modify. In this case we copy ``BIOG_2DA_GalaxyMap_X.upk``, and we put it in our proper mod folder under a new name ``BIOG_2DA_DLC_EARTH_GalaxyMap_X.upk``.
 
