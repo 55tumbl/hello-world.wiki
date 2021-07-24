@@ -40,7 +40,8 @@ More generally, depending on how we created the package, we may have:
 
 ![](https://i.imgur.com/BEE1Q89.png)
 
-- Missing tables (for example, if we started from ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` to create ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc``): in that case, we can drag and drop the table export from Engine.pcc.
+- Missing tables (for example, if we started from ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` to create ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc``): in that case, we can drag and drop the table export from Engine.pcc. We can either choose the option to "Add only" the table we want, or "Clone all references". In the latter case, the Bio2DANumberedRows will be copied as well. Either way, we have to manually set the Class of our new 2DA table to the value of the import ``Engine.Bio2DANumberedRows``. Then, we can trash the class ``Bio2DANumberedRows`` from our package.
 
+![](https://i.imgur.com/NETKeGf.png)
 
 **1d) We get the names right, assuming people do not get too chummy.**
