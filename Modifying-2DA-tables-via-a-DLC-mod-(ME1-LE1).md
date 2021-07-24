@@ -32,7 +32,7 @@ However, not all of the 2DA groups are edited by that DLC. For example, if we wa
 
 **1c) We pick the 2DA tables we want to modify.**
 
-We want to leave in our package file only the tables that we are modifying. Note that it may or may not be absolutely necessary, but is probably better to keep one file for each group of 2DA tables. In the figure below, we see that the ``GalaxyMap`` group contains several tables (e.g. ``Cluster``, ``Planet``, etc). If we also wanted to modify tables in the Equipment group, we'd make a separate file. Here we only want to modify ``GalaxyMap_PlotPlanet``, which defines the trackers on the galaxy map, so we'll get rid of the others.
+We want to leave in our package file only the tables that we are modifying. Note that it may or may not be absolutely necessary, but is probably better to keep one file for each group of 2DA tables. In the figure below, we see that the ``GalaxyMap`` group contains several tables (e.g. ``Cluster``, ``Planet``, etc). If we also wanted to modify tables in the ``Equipment`` group, we'd make a separate file. Here we only want to modify ``GalaxyMap_PlotPlanet``, which defines the trackers on the galaxy map, so we'll get rid of the others.
 
 More generally, depending on how we created the package, we may have:
 
@@ -40,7 +40,7 @@ More generally, depending on how we created the package, we may have:
 
 ![](https://i.imgur.com/BEE1Q89.png)
 
-- Missing tables (for example, if we started from ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` to create ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc``): in that case, we can drag and drop the table export from Engine.pcc. We can either choose the option to "Add only" the table we want, or "Clone all references". In the latter case, the Bio2DANumberedRows will be copied as well. Either way, we have to manually set the Class of our new 2DA table to the value of the import ``Engine.Bio2DANumberedRows``. Then, we can trash the class ``Bio2DANumberedRows`` from our package.
+- Missing tables (for example, if we started from ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` to create ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc``): in that case, we can drag and drop the table export from ``Engine.pcc``. We can either choose the option to "Add only" the table we want, or "Clone all references". In the latter case, the ``Bio2DANumberedRows`` class will be copied as well (as in the figure below). Either way, we do have to manually set the Class of our new 2DA table to the value of the import ``Engine.Bio2DANumberedRows``. Once that's done, we can trash the class ``Bio2DANumberedRows`` from our package.
 
 ![](https://i.imgur.com/NETKeGf.png)
 
