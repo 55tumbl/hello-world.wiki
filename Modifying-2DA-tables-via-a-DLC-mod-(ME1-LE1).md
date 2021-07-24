@@ -1,4 +1,4 @@
-In the first game of the trilogy, a lot of information is stored in the 2DA tables that can be found towards the bottom of the Engine.pcc file.
+In the first game of the trilogy, a lot of information is stored in the 2DA tables that can be found towards the bottom of the Engine.u or Engine.pcc file.
 
 ![](https://i.imgur.com/c09o5Xu.png)
 
