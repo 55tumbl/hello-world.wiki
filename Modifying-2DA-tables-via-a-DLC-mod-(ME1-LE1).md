@@ -29,4 +29,4 @@ However, not all of the 2DA groups are edited by that DLC. For example, if we wa
 
 **1c) We pick the 2DA tables we want to modify.**
 
-**1d) We get the names right, except when people get too chummy.**
+**1d) We get the names right, assuming people do not get too chummy.**
