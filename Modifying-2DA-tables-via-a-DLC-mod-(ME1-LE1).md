@@ -61,7 +61,7 @@ The export with a little folder icon (Exp 8) issupposed to have the same name as
 
 The 2DA table (or tables) must also be named carefully. It consist in three parts.
 - The first part should be exactly the same as the name of the 2DA table export in ``Engine.pcc``, in our case ``GalaxyMap_PlotPlanet``. 
-- The second part is ``_part``, which signifies that this is an addition to the base 2DA file that is in Engine. If this ``_part`` is not there, we go in the ``Names`` tab and edit the name (e.g. from ``GalaxyMap_PlotPlanet`` to ``GalaxyMap_PlotPlanet_part``).
+- The second part is ``_part``, which signifies that this is not a whole new 2DA table, but an addition to the base 2DA table that is in Engine. If this ``_part`` is not there, we go in the ``Names`` tab and edit the name (e.g. from ``GalaxyMap_PlotPlanet`` to ``GalaxyMap_PlotPlanet_part``).
 - The last part of the displayed export name is ``_#`` (where # is a number). This is the instance index of the object name,  which can be defined under ``Metadata`` (note the displayed number is 1 unit below the value, so if the index is 2, it will show as ``_1``).
 
 ![](https://i.imgur.com/wauy2cr.png)
