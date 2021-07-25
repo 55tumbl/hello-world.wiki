@@ -13,13 +13,14 @@ We'll detail and illustrate those steps by creating a simple mod that tells the 
 
 ## **STEP 1. Creating the necessary package files and exports.**
 
+<br><br>
 **1a) We create a new DLC Starter Kit using Mod Manager.**
 
 ![](https://i.imgur.com/ayGPIT9.png)
 ![](https://i.imgur.com/e6BS0pd.png)
 
 
-**1b) We create our new 2DA DLC package file.**
+<br><br>**1b) We create our new 2DA DLC package file.**
 There are multiple ways to do so, but one of the easiest way (at least afaik when writing this guide) is to start from an existing 2DA package file.
 
 For ME1 (original game), all the 2DAs are duplicated in separate files in the ``CookedPC/Packages/2DAs`` directory. So we can just copy the one we want to modify. In this case we copy ``BIOG_2DA_GalaxyMap_X.upk``, and we put it in our proper mod folder under a new name ``BIOG_2DA_DLC_EARTH_GalaxyMap_X.upk``.
@@ -29,7 +30,7 @@ For LE1 (legendary edition), the 2DA tables for the Bring Down the Sky DLC are s
 However, not all of the 2DA groups are edited by that DLC. For example, if we wanted to edit the Equipment 2DA tables, we'll be very sorry to realize that there is no ``BIOG_2DA_UNC_Equipment_X.pcc``. No matter, we'll just copy ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` (for example), and rename it ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc`` (and we'll have a bit more work later on, but that's ok).
 
 
-
+<br><br>
 **1c) We pick the 2DA tables we want to modify.**
 
 We want to leave in our package file only the tables that we are modifying. Note that it may or may not be absolutely necessary, but is probably better to keep one file for each group of 2DA tables. In the figure below, we see that the ``GalaxyMap`` group contains several tables (e.g. ``Cluster``, ``Planet``, etc). If we also wanted to modify tables in the ``Equipment`` group, we'd make a separate file. Here we only want to modify ``GalaxyMap_PlotPlanet``, which defines the trackers on the galaxy map, so we'll get rid of the others.
@@ -44,6 +45,8 @@ More generally, depending on how we created the package, we may have:
 
 ![](https://i.imgur.com/NETKeGf.png)
 
+
+<br><br>
 **1d) We get the names right, assuming people do not get too chummy.**
 
 Now we have something that looks like this.
@@ -52,7 +55,7 @@ Now we have something that looks like this.
 
 There are two things that we must be careful to name correctly.
 
-The little folder (export 8) must have the same name as the package file. It's not the case in the example, so we go in the ``Names`` tab, we find the name of that folder and we use the right-click option to Edit the name, and correct it as in the figure below.
+The export with a little folder icon (Exp 8) issupposed to have the same name as the package file. It's not the case in the example, so we go in the ``Names`` tab, we find the name of that folder and we use the right-click option to Edit the name, and correct it as in the figure below.
 
 ![](https://i.imgur.com/uAmo9js.png)
 The 2DA table (or tables) must also be named carefully. It consist in three parts.
