@@ -58,6 +58,7 @@ There are two things that we must be careful to name correctly.
 The export with a little folder icon (Exp 8) issupposed to have the same name as the package file. It's not the case in the example, so we go in the ``Names`` tab, we find the name of that folder and we use the right-click option to Edit the name, and correct it as in the figure below.
 
 ![](https://i.imgur.com/uAmo9js.png)
+
 The 2DA table (or tables) must also be named carefully. It consist in three parts.
 - The first part should be exactly the same as the name of the 2DA table export in ``Engine.pcc``, in our case ``GalaxyMap_PlotPlanet``. 
 - The second part is ``_part``, which signifies that this is an addition to the base 2DA file that is in Engine. If this ``_part`` is not there, we go in the ``Names`` tab and edit the name (e.g. from ``GalaxyMap_PlotPlanet`` to ``GalaxyMap_PlotPlanet_part``).
