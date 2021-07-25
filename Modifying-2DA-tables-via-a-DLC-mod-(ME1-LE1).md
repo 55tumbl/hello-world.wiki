@@ -13,7 +13,7 @@ We'll detail and illustrate those steps by creating a simple mod that tells the 
 
 ## **STEP 1. Creating the necessary package files and exports.**
 
-<br><br>
+<br>
 **1a) We create a new DLC Starter Kit using Mod Manager.**
 
 ![](https://i.imgur.com/ayGPIT9.png)
