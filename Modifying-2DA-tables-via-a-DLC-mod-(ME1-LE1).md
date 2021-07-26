@@ -76,4 +76,4 @@ The important points are:
 * In case of a modified row, the 2DA index (value in the first column of the excel sheet) should obviously remain untouched, and be exactly the same as in vanilla.
 * In case of a new row, the index must be a value that is not used in vanilla (including the DLC_UNC partial tables), nor in another mod.
 
-The last point can become difficult once several mods start modifying the same tables. This is why I very highly recommend to keep a list of the indexes of modified rows, and new rows, for each modified table, and put it somewhere it can easily be accessed by other mod authors. I did this here (https://www.nexusmods.com/masseffect/articles/6) for my ME1 mods. Maybe a database will be set up at some point in the future.
+The last point can become difficult once several mods start modifying the same tables. This is why I very highly recommend to keep a list of the indexes of modified rows, and new rows, for each modified table, and put it somewhere it can easily be accessed by other mod authors. I did this [here](https://www.nexusmods.com/masseffect/articles/6) for my ME1 mods. Maybe a database will be set up at some point in the future.
