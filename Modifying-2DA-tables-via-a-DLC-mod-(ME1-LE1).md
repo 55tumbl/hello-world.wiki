@@ -66,6 +66,10 @@ The 2DA table (or tables) must also be named carefully. It consist in three part
 
 ![](https://i.imgur.com/wauy2cr.png)
 
+
+<br><br>
+**1e) We properly set up the object referencer (LE1 only).**
+
 <br><br>
 ## **STEP 2: Implementing our juicy modifications.**
 
