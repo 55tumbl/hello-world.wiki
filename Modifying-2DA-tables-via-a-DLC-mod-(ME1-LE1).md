@@ -94,10 +94,28 @@ Once this is done, we go back to our 2DA DLC package, and we import the Excel fi
 
 The last point can become difficult once several mods start modifying the same tables. This is why I very highly recommend to keep a list of the indexes of modified rows, and new rows, for each modified table, and put it somewhere it can easily be accessed by other mod authors. I did this [here](https://www.nexusmods.com/masseffect/articles/6) for my ME1 mods. Maybe a database will be set up at some point in the future.
 
+<br><br>
+## **STEP 3: Informing the game that it has to load our file.**
+
+This is actually pretty easy.
+
+We find the ``Autoload.ini`` file (which was created by Mod Manager in our DLC Starter Kit) in our mod directory, and open it with any plain text editor.
+
+And we simply add the line ``2DA1=BIOG_2DA_MOD_EARTH_GalaxyMap_X``:
+
+![](https://i.imgur.com/RYzhnlG.png)
+
+- The name used here is simply the name of the file that we created earlier (without the ``.pcc`` at the end).
+- If we modify multiple 2DA tables in the same group (e.g. ``GalaxyMap_Planet`` and ``GalaxyMap_PlotPlanet``), they will be in the same file. So that single line in ``Autoload.ini`` will be sufficient.
+- If we modify 2DA tables in different groups, we will have several ``BIOG_2DA_MOD_`` package files, each of them should have its own line, like in the example below.
+
+![](https://i.imgur.com/jLKv9VB.png)
+
+
 
 <br><br>
 ## **Epilogue**
 
-Now we just install our DLC mod with mod manager, and we go check out the Galaxy Map, which is full of new exciting and extremely useful information.
+Now we can install our DLC mod with mod manager, and we go check out the Galaxy Map, which is full of new exciting and extremely useful information.
 
 ![](https://i.imgur.com/Fhu1KXx.png)
