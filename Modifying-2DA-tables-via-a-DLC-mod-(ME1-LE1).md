@@ -79,7 +79,7 @@ We can start from the vanilla 2DA table in Engine.pcc, and export it to excel us
 
 In Excel, we make the modifications we want. Here we have made some modifications to the row corresponding to Noveria (id=23), and added a new row (id=9001).
 
-![](https://i.imgur.com/DEExY1x.png)
+![](https://i.imgur.com/ZazsrDy.png)
 
 
 The important points are:
