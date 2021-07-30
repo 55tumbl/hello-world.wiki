@@ -23,11 +23,11 @@ We'll detail and illustrate those steps by creating a simple mod that tells the 
 <br><br>**1b) We create our new 2DA DLC package file.**
 There are multiple ways to do so, but one of the easiest way (at least afaik when writing this guide) is to start from an existing 2DA package file.
 
-For ME1 (original game), all the 2DAs are duplicated in separate files in the ``CookedPC/Packages/2DAs`` directory. So we can just copy the one we want to modify. In this case we copy ``BIOG_2DA_GalaxyMap_X.upk``, and we put it in our proper mod folder under a new name ``BIOG_2DA_DLC_EARTH_GalaxyMap_X.upk``.
+For ME1 (original game), all the 2DAs are duplicated in separate files in the ``CookedPC/Packages/2DAs`` directory. So we can just copy the one we want to modify. In this case we copy ``BIOG_2DA_GalaxyMap_X.upk``, and we put it in our proper mod folder under a new name ``BIOG_2DA_MOD_EARTH_GalaxyMap_X.upk``.
 
-For LE1 (legendary edition), the 2DA tables for the Bring Down the Sky DLC are still in separate files in the main CookedPCConsole folder. We will find ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` and copy it in the CookedPCConsole directory of our DLC mod, under a new name ``BIOG_2DA_DLC_EARTH_GalaxyMap_X.pcc``.
+For LE1 (legendary edition), the 2DA tables for the Bring Down the Sky DLC are still in separate files in the main CookedPCConsole folder. We will find ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` and copy it in the CookedPCConsole directory of our DLC mod, under a new name ``BIOG_2DA_MOD_EARTH_GalaxyMap_X.pcc``.
 
-However, not all of the 2DA groups are edited by Bring Down the Sky. For example, if we wanted to edit the Equipment 2DA tables, we'd be very sorry to realize that there is no ``BIOG_2DA_UNC_Equipment_X.pcc``. No matter, we'd just copy ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` (for example), and rename it ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc`` (and have a bit more work later on, but that's ok).
+However, not all of the 2DA groups are edited by Bring Down the Sky. For example, if we wanted to edit the Equipment 2DA tables, we'd be very sorry to realize that there is no ``BIOG_2DA_UNC_Equipment_X.pcc``. No matter, we'd just copy ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` (for example), and rename it ``BIOG_2DA_MOD_EARTH_Equipment_X.pcc`` (and have a bit more work later on, but that's ok).
 
 
 <br><br>
@@ -41,7 +41,7 @@ More generally, depending on how we created the package, we may have:
 
 ![](https://i.imgur.com/BEE1Q89.png)
 
-- Missing tables (for example, if we started from ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` to create ``BIOG_2DA_DLC_EARTH_Equipment_X.pcc``): in that case, we can drag and drop the table export from ``Engine.pcc``. We can either choose the option to "Add only" the table we want, or "Clone all references". In the latter case, the ``Bio2DANumberedRows`` class will be copied as well (as in the figure below). Either way, we do have to manually set the Class of our new 2DA table to the value of the import ``Engine.Bio2DANumberedRows``. Once that's done, we can trash the class ``Bio2DANumberedRows`` from our package.
+- Missing tables (for example, if we started from ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` to create ``BIOG_2DA_MOD_EARTH_Equipment_X.pcc``): in that case, we can drag and drop the table export from ``Engine.pcc``. We can either choose the option to "Add only" the table we want, or "Clone all references". In the latter case, the ``Bio2DANumberedRows`` class will be copied as well (as in the figure below). Either way, we do have to manually set the Class of our new 2DA table to the value of the import ``Engine.Bio2DANumberedRows``. Once that's done, we can trash the class ``Bio2DANumberedRows`` from our package.
 
 ![](https://i.imgur.com/NETKeGf.png)
 
