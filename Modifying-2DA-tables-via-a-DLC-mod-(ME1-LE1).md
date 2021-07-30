@@ -93,3 +93,11 @@ Once this is done, we go back to our 2DA DLC package, and we import the Excel fi
 * In case of a new row, the index must be a value that is not used in vanilla (including the DLC_UNC partial tables), nor in another mod.
 
 The last point can become difficult once several mods start modifying the same tables. This is why I very highly recommend to keep a list of the indexes of modified rows, and new rows, for each modified table, and put it somewhere it can easily be accessed by other mod authors. I did this [here](https://www.nexusmods.com/masseffect/articles/6) for my ME1 mods. Maybe a database will be set up at some point in the future.
+
+
+<br><br>
+## **Epilogue**
+
+Now we just install our DLC mod with mod manager, and we go check out the Galaxy Map, which is full of new exciting and extremely useful information.
+
+![](https://i.imgur.com/Fhu1KXx.png)
