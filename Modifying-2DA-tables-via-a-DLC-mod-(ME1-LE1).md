@@ -55,14 +55,14 @@ Now we have something that looks like this.
 
 There are two things that we must be careful to name correctly.
 
-The export with a little folder icon (Exp 8) issupposed to have the same name as the package file. It's not the case in the example, so we go in the ``Names`` tab, we find the name of that folder and we use the right-click option to Edit the name, and correct it as in the figure below.
+The export with a little folder icon (Exp 8) is supposed to have the same name as the package file. It's not the case in the example, so we go in the ``Names`` tab, we find the name of that folder and we use the right-click option to Edit the name, and correct it as in the figure below.
 
 ![](https://i.imgur.com/uAmo9js.png)
 
 The 2DA table (or tables) must also be named carefully. It consist in three parts.
 - The first part should be exactly the same as the name of the 2DA table export in ``Engine.pcc``, in our case ``GalaxyMap_PlotPlanet``. 
 - The second part is ``_part``, which signifies that this is not a whole new 2DA table, but an addition to the base 2DA table that is in Engine. If this ``_part`` is not there, we go in the ``Names`` tab and edit the name (e.g. from ``GalaxyMap_PlotPlanet`` to ``GalaxyMap_PlotPlanet_part``).
-- The last part of the displayed export name is ``_#`` (where # is a number). This is the instance index of the object name,  which can be defined under ``Metadata`` (note the displayed number is 1 unit below the value, so if the index is 2, it will show as ``_1``). This value is not particularly important unless you have several objects with the same name in the same file (which you should not have for 2DA tables), so you may just leave it at ``1```or whatever. Two mods that modify the same 2DA table will work together even if they use the same instance index.
+- The last part of the displayed export name is ``_#`` (where # is a number). This is the instance index of the object name,  which can be defined under ``Metadata`` (note the displayed number is 1 unit below the value, so if the index is 2, it will show as ``_1``). This value is not particularly important unless you have several objects with the same name in the same file (which you should not have for 2DA tables), so you may just leave it at ``1`` or whatever. Two mods that modify the same 2DA table will work together even if they use the same instance index.
 
 ![](https://i.imgur.com/wauy2cr.png)
 
@@ -77,7 +77,7 @@ We can start from the vanilla 2DA table in Engine.pcc, and export it to excel us
 
 ![](https://i.imgur.com/OZAHdbe.png)
 
-In Excel, we make the modifications we want. Here we have made some modifications to the row corresponding to Noveria (id=23), and added a new row (id=9001).
+In Excel, we make the modifications we want. Here we have made some modifications to the row corresponding to Noveria (id=23), and added a new row (id=9001). Once again, this tutorial is about how to turn 2DA modifications into a DLC mod, so I won't describe what the different columns and numbers correspond to, you are already supposed to have figured that out for your own mod.
 
 ![](https://i.imgur.com/s6u9ZSs.png)
 
@@ -88,7 +88,7 @@ Once this is done, we go back to our 2DA DLC package, and we import the Excel fi
 
 **The important points are:**
 * The overall structure of the table should be conserved. Let's not go and try to add new columns and stuff like that.
-* Only the modified rows and the new ones should be left in our 2DA table. Those that are not modified should be deleted.
+* Only the modified rows and the new ones should be left in our 2DA table. Those that are not modified should be deleted during the Excel stage.
 * In case of a modified row, the 2DA index (value in the first column of the excel sheet) should obviously remain untouched, and be exactly the same as in vanilla.
 * In case of a new row, the index must be a value that is not used in vanilla (including the DLC_UNC partial tables), nor in another mod.
 
