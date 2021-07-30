@@ -79,10 +79,14 @@ We can start from the vanilla 2DA table in Engine.pcc, and export it to excel us
 
 In Excel, we make the modifications we want. Here we have made some modifications to the row corresponding to Noveria (id=23), and added a new row (id=9001).
 
-![](https://i.imgur.com/ZazsrDy.png)
+![](https://i.imgur.com/s6u9ZSs.png)
+
+Once this is done, we go back to our 2DA DLC package, and we import the Excel file into the 2DA table.
+
+![](https://i.imgur.com/fYKJNg5.png)
 
 
-The important points are:
+**The important points are:**
 * The overall structure of the table should be conserved. Let's not go and try to add new columns and stuff like that.
 * Only the modified rows and the new ones should be left in our 2DA table. Those that are not modified should be deleted.
 * In case of a modified row, the 2DA index (value in the first column of the excel sheet) should obviously remain untouched, and be exactly the same as in vanilla.
