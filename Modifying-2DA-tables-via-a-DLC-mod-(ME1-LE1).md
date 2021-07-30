@@ -73,6 +73,14 @@ The 2DA table (or tables) must also be named carefully. It consist in three part
 <br><br>
 ## **STEP 2: Implementing our juicy modifications.**
 
+We can start from the vanilla 2DA table in Engine.pcc, and export it to excel using the relevant button in the top right corner:
+
+![](https://i.imgur.com/OZAHdbe.png)
+
+In Excel, we make the modifications we want. Here we have made some modifications to the row corresponding to Noveria (id=23), and added a new row (id=9001).
+
+![](https://i.imgur.com/DEExY1x.png)
+
 
 The important points are:
 * The overall structure of the table should be conserved. Let's not go and try to add new columns and stuff like that.
