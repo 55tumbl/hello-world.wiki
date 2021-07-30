@@ -107,10 +107,9 @@ And we simply add the line ``2DA1=BIOG_2DA_MOD_EARTH_GalaxyMap_X``:
 
 - The name used here is simply the name of the file that we created earlier (without the ``.pcc`` at the end).
 - If we modify multiple 2DA tables in the same group (e.g. ``GalaxyMap_Planet`` and ``GalaxyMap_PlotPlanet``), they will be in the same file. So that single line in ``Autoload.ini`` will be sufficient.
-- If we modify 2DA tables in different groups, we will have several ``BIOG_2DA_MOD_`` package files, each of them should have its own line, like in the example below.
+- If we modify 2DA tables in different groups, we will have several ``BIOG_2DA_MOD_`` package files, each of them should have its own line, like this:
 
-![](https://i.imgur.com/jLKv9VB.png)
-
+![](https://i.imgur.com/q5QCkrX.png)
 
 
 <br><br>
