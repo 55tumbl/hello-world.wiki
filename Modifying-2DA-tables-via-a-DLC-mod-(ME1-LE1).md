@@ -77,7 +77,7 @@ We can start from the vanilla 2DA table in Engine.pcc, and export it to excel us
 
 ![](https://i.imgur.com/OZAHdbe.png)
 
-In Excel, we make the modifications we want. Here we have made some modifications to the row corresponding to Noveria (id=23), and added a new row (id=9001). Once again, this tutorial is about how to turn 2DA modifications into a DLC mod, so I won't describe what the different columns and numbers correspond to, you are already supposed to have figured that out for your own mod.
+In Excel, we make the modifications we want. Here we have made some modifications to the row corresponding to Noveria (id=23), and added a new row (id=9001). I won't go into what the different columns and numbers correspond to, since this tutorial is about turning 2DA modifications into a DLC mod, assuming the authors knows what to do in the 2DA table.
 
 ![](https://i.imgur.com/s6u9ZSs.png)
 
