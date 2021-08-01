@@ -7,7 +7,7 @@ Figuring out the organisation of the data in those tables might require a little
 The three main steps consist in:
 1) Creating the necessary package files and exports in those files.
 2) Filling those files with the juicy modifications that we want to make.
-3) Properly informing the game that it has to take these files into account.
+3) Properly informing the game that we wish our new files to be taken into account.
 
 We'll detail and illustrate those steps by creating a simple mod that tells the player where Earth is, and where it isn't. This will hopefully make taking Earth back slightly easier when push will come to shove.
 
