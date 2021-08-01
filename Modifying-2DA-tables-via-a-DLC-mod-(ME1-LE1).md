@@ -70,6 +70,11 @@ The 2DA table (or tables) must also be named carefully. It consist in three part
 <br><br>
 **1e) We properly set up the object referencer (LE1 only).**
 
+In Legendary Edition, we need to make sure that the ReferencedObjects array in the ObjectReferencer export does contain our table(s), as well as itself. Other unnecessary remnants of our package editing adventures can be removed without too much hesitation.
+
+![](https://i.imgur.com/SRyNK3e.png)
+
+
 <br><br>
 ## **STEP 2: Implementing our juicy modifications.**
 
