@@ -122,7 +122,7 @@ Modifying 2DA tables via mergemod is generally not recommended, since it is more
 
 However there are some 2DA tables for which the DLC method described above only works to modify existing rows, but not to add new rows. In this case, or in a situation where it is the intent of the mod to completely overwrite a 2DA table (and not just modify certain lines), then it can make sense to use the merge mod approach.
 
-I won't go into too much detail here, you should refer to the mergemod documentation of Mod Manager. But in brief, you need to:
+I won't go into too much detail here, you should refer to the [mergemod documentation](https://github.com/ME3Tweaks/ME3TweaksModManager/blob/staticfiles/documentation/merge_mods.md) of Mod Manager. But in brief, you need to:
 
 * Create a New Package file that contains the 2DA table that you want to replace. You can mostly follow the steps above on how to do this manually. In this case, the 2DA table should be named exactly as in ``Engine.cc``, without the ``_part_0`` at the end. And it should contain the whole (modified) 2DA table, not only the modified / added rows.
 
