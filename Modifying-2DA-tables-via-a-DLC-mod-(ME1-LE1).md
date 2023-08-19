@@ -42,9 +42,20 @@ If we open ``BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X.pcc`` with Package Editor, we'l
 - The second part is ``_part``, which signifies that this is not a whole new 2DA table, but an addition to the base 2DA table that is in Engine.
 - The last part of the displayed export name is ``_#`` (where # is a number). This is the instance index of the object name,  which can be defined under ``Metadata`` (note the displayed number is 1 unit below the value, so if the index is 1, it will show as ``_0``). This value is not particularly important unless you have several objects with the same name in the same file (which you should not have for 2DA tables), so you may just leave it at ``_0`` or whatever. Two mods that modify the same 2DA table will work together even if they use the same instance index.
 
-2) The ObjectReferencer
+2) The ObjectReferencer, which should have in it's properties an array named ``ReferencedObjects`` that contains a reference to the ObjectReferencer itself, and to each of the 2DA tables exports. Check that it is indeed the case, and if not you can add/remove/modify the items in the ``ReferencedObjects`` array.
 
-<br><br>**1b) We create our new 2DA DLC package file.**
+<br><br>**Alternative: create manually the 2DA package file**
+
+Using Mod Manager's feature to create the 2DA package files along with the DLC Starter Pack is the easiest way to do this. But it is also possible to do it manually.
+
+* Create a New Empty Package (for LE1) using Package Editor, and name it ``BIOG_2DA_DLC_MOD_TUTO_EARTH_GalaxyMap_X`` (replace ``TUTO_EARTH`` by the short name of your mod, and ``Galaxy_Map`` by the name of the group of 2DA tables). 
+
+* Open ``Engine.pcc`` in a new window of Package Editor, find the 2DA table that you want to modify, and drag&drop it into your new package file. Select "Add Only" in the drag&drop popup menu of Package Editor. Repeat with any other 2DA tables you want to modify from the same group (e.g. ``GalaxyMap_Cluster``).
+
+* Under ``Names`` in your new package file, èdit the names of the 2DA tables to add ``_part`` at the end.
+
+* Under ``Tree View``, for each 2DA table export, select the ``Metadata`` tab, set the ``Object Index`` to 1, and uncheck the ``ForcedExport`` flag. 
+
 There are multiple ways to do so, but one of the easiest way (at least afaik when writing this guide) is to start from an existing 2DA package file.
 
 For ME1 (original game), all the 2DAs are duplicated in separate files in the ``CookedPC/Packages/2DAs`` directory. So we can just copy the one we want to modify. In this case we copy ``BIOG_2DA_GalaxyMap_X.upk``, and we put it in our proper mod folder under a new name ``BIOG_2DA_MOD_EARTH_GalaxyMap_X.upk``.
