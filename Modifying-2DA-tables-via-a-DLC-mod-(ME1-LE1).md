@@ -13,7 +13,7 @@
 
 In the first game of the trilogy, a lot of information is stored in the 2DA tables that can be found towards the bottom of the ``Engine.u`` (ME1) or ``Engine.pcc`` (LE1) file.
 
-![](https://i.imgur.com/c09o5Xu.png)
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic0.png)
 
 Figuring out the organisation of the data in those tables might require a little bit of digging and poking around, as it is not always trivial. But we'll assume here that the reader knows exactly what they want to modify. 
 
