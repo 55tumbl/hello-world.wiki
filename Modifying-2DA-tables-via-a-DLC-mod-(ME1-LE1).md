@@ -37,6 +37,13 @@ Once the DLC mod has been created, we can go look inside the ``CookedPCConsole``
 
 If we open ``BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X.pcc`` with Package Editor, we'll see that it contains 2 exports: 
 
+1) The empty 2DA table. Importantly, the name is somewhat different than that of the corresponding table in ``Engine.pcc``:
+- The first part should be exactly the same as the name of the 2DA table export in Engine, in our case ``GalaxyMap_PlotPlanet``. 
+- The second part is ``_part``, which signifies that this is not a whole new 2DA table, but an addition to the base 2DA table that is in Engine.
+- The last part of the displayed export name is ``_#`` (where # is a number). This is the instance index of the object name,  which can be defined under ``Metadata`` (note the displayed number is 1 unit below the value, so if the index is 1, it will show as ``_0``). This value is not particularly important unless you have several objects with the same name in the same file (which you should not have for 2DA tables), so you may just leave it at ``_0`` or whatever. Two mods that modify the same 2DA table will work together even if they use the same instance index.
+
+2) The ObjectReferencer
+
 <br><br>**1b) We create our new 2DA DLC package file.**
 There are multiple ways to do so, but one of the easiest way (at least afaik when writing this guide) is to start from an existing 2DA package file.
 
