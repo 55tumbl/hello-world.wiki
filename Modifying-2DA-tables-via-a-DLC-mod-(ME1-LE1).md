@@ -101,17 +101,15 @@ The last point can become difficult once several mods start modifying the same t
 
 ## **STEP 3: Informing the game that it has to load our file.**
 
-This is actually pretty easy.
+The file ``Autoload.ini`` in our mod directory should contain instructions for the game to properly load the 2DA package files in our DLC mod.   The DLC Starter Kit feature of Mod Manager should have automatically done this if you've used the option to add all your 2DA tables when creating the DLC mod. In case you want to see how it looks, or have created your package files manually, you can open ``Autoload.ini`` with any plain text editor.
 
-We find the ``Autoload.ini`` file (which was created by Mod Manager in our DLC Starter Kit) in our mod directory, and open it with any plain text editor.
-
-And we simply add the line ``2DA1=BIOG_2DA_MOD_EARTH_GalaxyMap_X``:
+For our example mod, it should simply include the line ``2DA1=BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X``:
 
 ![](https://i.imgur.com/RYzhnlG.png)
 
-- The name used here is simply the name of the file that we created earlier (without the ``.pcc`` at the end).
-- If we modify multiple 2DA tables in the same group (e.g. ``GalaxyMap_Planet`` and ``GalaxyMap_PlotPlanet``), they will be in the same file. So that single line in ``Autoload.ini`` will be sufficient.
-- If we modify 2DA tables in different groups, we will have several ``BIOG_2DA_MOD_`` package files, each of them should have its own line, like this:
+- The name used here is simply the name of the 2DA package file that we created, without the ``.pcc`` at the end.
+- If we modify multiple 2DA tables in the same group (e.g. ``GalaxyMap_Planet`` and ``GalaxyMap_PlotPlanet``), they are in the same file. So that single line in ``Autoload.ini`` is sufficient.
+- If we modify 2DA tables in different groups, we have several ``BIOG_2DA_MOD_`` package files, each of them should have its own line, like this:
 
 ![](https://i.imgur.com/q5QCkrX.png)
 
