@@ -5,6 +5,7 @@
 [STEP 1. Creating a DLC mod including a 2DA package file](#creation)    
 [STEP 2. Implementing our 2DA modifications](#modification)   
 [STEP 3: Informing the game that it has to load our file](#autoload)   
+[Alternative: Modifying 2DA tables via mergemod](#mergemod)    
 [Conclusion](#conclusion)  
 
 <a name="introduction"/>
