@@ -63,32 +63,6 @@ Using Mod Manager's feature to create the 2DA package files along with the DLC S
 
 
 
-![](https://i.imgur.com/BEE1Q89.png)
-
-- Missing tables (for example, if we started from ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` to create ``BIOG_2DA_MOD_EARTH_Equipment_X.pcc``): in that case, we can drag and drop the table export from ``Engine.pcc``. We can either choose the option to "Add only" the table we want, or "Clone all references". In the latter case, the ``Bio2DANumberedRows`` class will be copied as well (as in the figure below). Either way, we do have to manually set the Class of our new 2DA table to the value of the import ``Engine.Bio2DANumberedRows``. Once that's done, we can trash the class ``Bio2DANumberedRows`` from our package.
-
-![](https://i.imgur.com/NETKeGf.png)
-
-
-<br><br>
-**1d) We get the names right, assuming people do not get too chummy.**
-
-Now we have something that looks like this.
-
-![](https://i.imgur.com/DqmxBQj.png)
-
-There are two things that we must be careful to name correctly.
-
-The export with a little folder icon (Exp 8) is supposed to have the same name as the package file. It's not the case in the example, so we go in the ``Names`` tab, we find the name of that folder and we use the right-click option to Edit the name, and correct it as in the figure below.
-
-![](https://i.imgur.com/uAmo9js.png)
-
-The 2DA table (or tables) must also be named carefully. It consist in three parts.
-- The first part should be exactly the same as the name of the 2DA table export in ``Engine.pcc``, in our case ``GalaxyMap_PlotPlanet``. 
-- The second part is ``_part``, which signifies that this is not a whole new 2DA table, but an addition to the base 2DA table that is in Engine. If this ``_part`` is not there, we go in the ``Names`` tab and edit the name (e.g. from ``GalaxyMap_PlotPlanet`` to ``GalaxyMap_PlotPlanet_part``).
-- The last part of the displayed export name is ``_#`` (where # is a number). This is the instance index of the object name,  which can be defined under ``Metadata`` (note the displayed number is 1 unit below the value, so if the index is 2, it will show as ``_1``). This value is not particularly important unless you have several objects with the same name in the same file (which you should not have for 2DA tables), so you may just leave it at ``1`` or whatever. Two mods that modify the same 2DA table will work together even if they use the same instance index.
-
-![](https://i.imgur.com/wauy2cr.png)
 
 
 <br><br>
