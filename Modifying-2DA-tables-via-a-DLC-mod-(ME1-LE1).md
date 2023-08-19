@@ -35,9 +35,7 @@ We'll detail and illustrate those steps by creating a simple mod that tells the 
 
 **1a) We create a new DLC Starter Kit using Mod Manager.**
 
-![](https://i.imgur.com/ayGPIT9.png)
-![](https://i.imgur.com/e6BS0pd.png)
-
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic1.jpg)
 
 <br><br>**1b) We create our new 2DA DLC package file.**
 There are multiple ways to do so, but one of the easiest way (at least afaik when writing this guide) is to start from an existing 2DA package file.
