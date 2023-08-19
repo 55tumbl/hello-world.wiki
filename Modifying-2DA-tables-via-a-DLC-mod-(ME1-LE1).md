@@ -42,7 +42,7 @@ If we open ``BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X.pcc`` with Package Editor, we'l
 - The second part is ``_part``, which signifies that this is not a whole new 2DA table, but an addition to the base 2DA table that is in Engine.
 - The last part of the displayed export name is ``_#`` (where # is a number). This is the instance index of the object name,  which can be defined under ``Metadata`` (note the displayed number is 1 unit below the value, so if the index is 1, it will show as ``_0``). This value is not particularly important unless you have several objects with the same name in the same file (which you should not have for 2DA tables), so you may just leave it at ``_0`` or whatever. Two mods that modify the same 2DA table will work together even if they use the same instance index.
 
-2) The ObjectReferencer, which should have in it's properties an array named ``ReferencedObjects`` that contains a reference to the ObjectReferencer itself, and to each of the 2DA tables exports. Check that it is indeed the case, and if not you can add/remove/modify the items in the ``ReferencedObjects`` array.
+2) The ObjectReferencer (LE1 only), which should have in its properties an array named ``ReferencedObjects`` that contains a reference to the ObjectReferencer itself, and to each of the 2DA tables exports. Check that it is indeed the case, and if not you can add/remove/modify the items in the ``ReferencedObjects`` array.
 
 ![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic2.jpg)
 
@@ -63,21 +63,12 @@ Using Mod Manager's feature to create the 2DA package files along with the DLC S
 
 ![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic4.png)
 
-* To get an ObjectReferencer, you can open for example one of the vanilla files ``BIOG_2DA_UNC_(...).pcc`` in a new window of Package Editor, and drag&drop its ObjectReferencer into your new package file, again with "Add Only (...) as Child of Root". You will get a few warnings that some relinks failed, but this is normal.
+* To get an ObjectReferencer (LE1 only), you can open for example one of the vanilla files ``BIOG_2DA_UNC_(...).pcc`` in a new window of Package Editor, and drag&drop its ObjectReferencer into your new package file, again with "Add Only (...) as Child of Root". You will get a few warnings that some relinks failed, but this is normal.
 
 * Under ``Tree View``, select the ObjectReferencer and ``Properties`` tab, and make sure that the ``ReferencedObjects`` array contains references to the ObjectReferencer itself, and to each 2DA table export in your file. Remove all other items from that array.
 
 
 
-
-
-
-<br><br>
-**1e) We properly set up the object referencer (LE1 only).**
-
-In Legendary Edition, we need to make sure that the ReferencedObjects array in the ObjectReferencer export does contain our table(s), as well as itself. Other unnecessary remnants of our package editing adventures can be removed without too much hesitation.
-
-![](https://i.imgur.com/SRyNK3e.png)
 <br><br>
 
 <a name="modification"/>
@@ -86,15 +77,15 @@ In Legendary Edition, we need to make sure that the ReferencedObjects array in t
 
 We can start from the vanilla 2DA table in Engine.pcc, and export it to excel using the relevant button in the top right corner:
 
-![](https://i.imgur.com/OZAHdbe.png)
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic5.png)
 
 In Excel, we make the modifications we want. Here we have made some modifications to the row corresponding to Noveria (id=23), and added a new row (id=9001). I won't go into what the different columns and numbers correspond to, since this tutorial is about turning 2DA modifications into a DLC mod, assuming the author knows what to do in the 2DA table.
 
-![](https://i.imgur.com/s6u9ZSs.png)
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic6.png)
 
 Once this is done, we go back to our 2DA DLC package, and we import the Excel file into the 2DA table.
 
-![](https://i.imgur.com/fYKJNg5.png)
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic7.png)
 
 
 **The important points are:**
