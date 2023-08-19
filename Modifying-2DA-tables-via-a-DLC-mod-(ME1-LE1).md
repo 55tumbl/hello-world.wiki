@@ -1,6 +1,7 @@
-by [55tumbl](https://www.nexusmods.com/users/57559146)
-- August 2021: original version of the tutorial.
-- August 2023: tutorial updated to account for new features of Mod Manager.
+- [55tumbl](https://www.nexusmods.com/users/57559146), August 2021: original version of the tutorial.
+- [55tumbl](https://www.nexusmods.com/users/57559146), August 2023: tutorial updated to account for new features of Mod Manager.
+
+## Introduction
 
 In the first game of the trilogy, a lot of information is stored in the 2DA tables that can be found towards the bottom of the ``Engine.u`` (ME1) or ``Engine.pcc`` (LE1) file.
 
@@ -9,9 +10,9 @@ In the first game of the trilogy, a lot of information is stored in the 2DA tabl
 Figuring out the organisation of the data in those tables might require a little bit of digging and poking around, as it is not always trivial. But we'll assume here that the reader knows exactly what they want to modify. 
 
 There are 3 options for making a mod that modifies values in 2DA tables:
-1) Directly editing the values in the 2DA tables in ``Engine.pcc``. This is the easiest way, and it can sometimes be useful for preliminary tests of feasibility, but it is absolutely not a good option for distributing a mod. I would even recommend to avoid this for personal use mods, and to steer away from this as quickly as possible during development.
-2) Fortunately, the game still has a system to incorporate updates of the 2DA tables (row replacements or additions) via DLC files. So we will see here how to take advantage of that system. This is the preferred option both in terms of compatibility (it allows different mods to alter the same 2DA table) and user-friendliness (the mod can be installed - uninstalled - temporarily disabled like any DLC mod).
-3) Via Merge mod
+1) Directly editing the values in the 2DA tables in ``Engine.pcc``. This is the easiest way, and it can sometimes be useful for preliminary tests of feasibility, but it is absolutely not a good option for distributing a mod. I would even recommend to avoid this for personal use mods, and to steer away from this as quickly as possible during development. It is indeed very unpractical to install-uninstall.
+2) Fortunately, the game still has a system to incorporate updates of the 2DA tables (row replacements or additions) via DLC files. So we will see here how to take advantage of that system. This is the <ins>preferred option</ins> both in terms of compatibility (it allows different mods to alter the same 2DA table) and user-friendliness (the mod can be installed / uninstalled / temporarily disabled like any DLC mod).
+3) Via a [Merge Mod](https://github.com/ME3Tweaks/ME3TweaksModManager/blob/staticfiles/documentation/merge_mods.md), using ``assetupdate`` to replace the export containing the 2DA table. This means completely overwriting one table, which can cause compatibility issues with other mods modifying the same table. This approach is therefore only justified if the mod is meant to completely replace one table instead of modifying or adding certain lines, or if the DLC approach is impossible (which is sometimes the case, as we'll see below). In all other cases, the DLC approach should be preferred.
 
 The three main steps consist in:
 1) Creating the necessary package files and exports in those files.
