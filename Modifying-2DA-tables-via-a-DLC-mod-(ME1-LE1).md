@@ -44,6 +44,9 @@ If we open ``BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X.pcc`` with Package Editor, we'l
 
 2) The ObjectReferencer, which should have in it's properties an array named ``ReferencedObjects`` that contains a reference to the ObjectReferencer itself, and to each of the 2DA tables exports. Check that it is indeed the case, and if not you can add/remove/modify the items in the ``ReferencedObjects`` array.
 
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic2.jpg)
+
+
 <br><br>**Alternative: create manually the 2DA package file**
 
 Using Mod Manager's feature to create the 2DA package files along with the DLC Starter Pack is the easiest way to do this. But it is also possible to do it manually.
