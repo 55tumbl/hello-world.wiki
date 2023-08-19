@@ -2,7 +2,9 @@
 - [55tumbl](https://www.nexusmods.com/users/57559146), August 2023: tutorial updated to account for new features of Mod Manager.
 
 [Introduction](#introduction)  
-[STEP 1. Creating a DLC mod with the 2DA package file(s)](#creation)
+[STEP 1. Creating a DLC mod including a 2DA package file](#creation)    
+[STEP 2. Implementing our 2DA modifications](#modification)   
+[STEP 3: Informing the game that it has to load our file](#autoload)   
 [Conclusion](#conclusion)  
 
 <a name="introduction"/>
@@ -28,9 +30,8 @@ The three main steps consist in:
 We'll detail and illustrate those steps by creating a simple mod that tells the player where Earth is, and where it isn't. This will hopefully make taking Earth back slightly easier when push will come to shove.
 
 <a name="creation"/>
-## **Creation**
-## **STEP 1. Creating a DLC mod with the 2DA package file(s)**
 
+## **STEP 1. Creating a DLC mod including a 2DA package file**
 
 **1a) We create a new DLC Starter Kit using Mod Manager.**
 
@@ -91,10 +92,11 @@ The 2DA table (or tables) must also be named carefully. It consist in three part
 In Legendary Edition, we need to make sure that the ReferencedObjects array in the ObjectReferencer export does contain our table(s), as well as itself. Other unnecessary remnants of our package editing adventures can be removed without too much hesitation.
 
 ![](https://i.imgur.com/SRyNK3e.png)
-
-
 <br><br>
-## **STEP 2: Implementing our juicy modifications.**
+
+<a name="modification"/>
+
+## **STEP 2. Implementing our 2DA modifications**
 
 We can start from the vanilla 2DA table in Engine.pcc, and export it to excel using the relevant button in the top right corner:
 
@@ -118,6 +120,8 @@ Once this is done, we go back to our 2DA DLC package, and we import the Excel fi
 The last point can become difficult once several mods start modifying the same tables. This is why I very highly recommend to keep a list of the indexes of modified rows, and new rows, for each modified table, and put it somewhere it can easily be accessed by other mod authors. I did this [here](https://www.nexusmods.com/masseffect/articles/6) for my ME1 mods. Maybe a database will be set up at some point in the future.
 
 <br><br>
+<a name="autoload"/>
+
 ## **STEP 3: Informing the game that it has to load our file.**
 
 This is actually pretty easy.
