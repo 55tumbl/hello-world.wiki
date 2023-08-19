@@ -57,7 +57,11 @@ Using Mod Manager's feature to create the 2DA package files along with the DLC S
 
 * Under ``Names`` in your new package file, èdit the names of the 2DA tables to add ``_part`` at the end.
 
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic3.jpg)
+
 * Under ``Tree View``, for each 2DA table export, select the ``Metadata`` tab, set the ``Object Index`` to 1, and uncheck the ``ForcedExport`` flag. 
+
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic4.png)
 
 * To get an ObjectReferencer, you can open for example one of the vanilla files ``BIOG_2DA_UNC_(...).pcc`` in a new window of Package Editor, and drag&drop its ObjectReferencer into your new package file, again with "Add Only (...) as Child of Root". You will get a few warnings that some relinks failed, but this is normal.
 
