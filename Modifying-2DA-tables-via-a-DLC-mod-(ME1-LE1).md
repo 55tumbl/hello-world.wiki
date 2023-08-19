@@ -2,9 +2,11 @@
 - [55tumbl](https://www.nexusmods.com/users/57559146), August 2023: tutorial updated to account for new features of Mod Manager.
 
 [Introduction](#introduction)  
-[Epilogue](#epilogue)  
+[STEP 1. Creating a DLC mod with the 2DA package file(s)](#creation)
+[Conclusion](#conclusion)  
 
 <a name="introduction"/>
+
 ## Introduction
 
 In the first game of the trilogy, a lot of information is stored in the 2DA tables that can be found towards the bottom of the ``Engine.u`` (ME1) or ``Engine.pcc`` (LE1) file.
@@ -25,7 +27,9 @@ The three main steps consist in:
 
 We'll detail and illustrate those steps by creating a simple mod that tells the player where Earth is, and where it isn't. This will hopefully make taking Earth back slightly easier when push will come to shove.
 
-## **STEP 1. Creating the necessary package files and exports.**
+<a name="creation"/>
+## **Creation**
+## **STEP 1. Creating a DLC mod with the 2DA package file(s)**
 
 
 **1a) We create a new DLC Starter Kit using Mod Manager.**
@@ -132,8 +136,8 @@ And we simply add the line ``2DA1=BIOG_2DA_MOD_EARTH_GalaxyMap_X``:
 
 
 <br><br>
-<a name="epilogue"/>
-## **Epilogue**
+<a name="conclusion"/>
+## **Conclusion**
 
 Now we can install our DLC mod with mod manager, and we go check out the Galaxy Map, which is full of new exciting and extremely useful information.
 
