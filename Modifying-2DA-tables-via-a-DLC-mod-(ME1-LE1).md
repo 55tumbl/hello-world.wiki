@@ -50,29 +50,18 @@ Using Mod Manager's feature to create the 2DA package files along with the DLC S
 
 * Create a New Empty Package (for LE1) using Package Editor, and name it ``BIOG_2DA_DLC_MOD_TUTO_EARTH_GalaxyMap_X`` (replace ``TUTO_EARTH`` by the short name of your mod, and ``Galaxy_Map`` by the name of the group of 2DA tables). 
 
-* Open ``Engine.pcc`` in a new window of Package Editor, find the 2DA table that you want to modify, and drag&drop it into your new package file. Select "Add Only" in the drag&drop popup menu of Package Editor. Repeat with any other 2DA tables you want to modify from the same group (e.g. ``GalaxyMap_Cluster``).
+* Open ``Engine.pcc`` in a new window of Package Editor, find the 2DA table that you want to modify, and drag&drop it into your new package file. Select "Add Only (...) as Child of Root" in the drag&drop popup menu of Package Editor. Repeat with any other 2DA tables you want to modify from the same group (e.g. ``GalaxyMap_Cluster``).
 
 * Under ``Names`` in your new package file, èdit the names of the 2DA tables to add ``_part`` at the end.
 
 * Under ``Tree View``, for each 2DA table export, select the ``Metadata`` tab, set the ``Object Index`` to 1, and uncheck the ``ForcedExport`` flag. 
 
-There are multiple ways to do so, but one of the easiest way (at least afaik when writing this guide) is to start from an existing 2DA package file.
+* To get an ObjectReferencer, you can open for example one of the vanilla files ``BIOG_2DA_UNC_(...).pcc`` in a new window of Package Editor, and drag&drop its ObjectReferencer into your new package file, again with "Add Only (...) as Child of Root". You will get a few warnings that some relinks failed, but this is normal.
 
-For ME1 (original game), all the 2DAs are duplicated in separate files in the ``CookedPC/Packages/2DAs`` directory. So we can just copy the one we want to modify. In this case we copy ``BIOG_2DA_GalaxyMap_X.upk``, and we put it in our proper mod folder under a new name ``BIOG_2DA_MOD_EARTH_GalaxyMap_X.upk``.
-
-For LE1 (legendary edition), the 2DA tables for the Bring Down the Sky DLC are still in separate files in the main CookedPCConsole folder. We will find ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` and copy it in the CookedPCConsole directory of our DLC mod, under a new name ``BIOG_2DA_MOD_EARTH_GalaxyMap_X.pcc``.
-
-However, not all of the 2DA groups are edited by Bring Down the Sky. For example, if we wanted to edit the Equipment 2DA tables, we'd be very sorry to realize that there is no ``BIOG_2DA_UNC_Equipment_X.pcc``. No matter, we'd just copy ``BIOG_2DA_UNC_GalaxyMap_X.pcc`` (for example), and rename it ``BIOG_2DA_MOD_EARTH_Equipment_X.pcc`` (and have a bit more work later on, but that's ok).
+* Under ``Tree View``, select the ObjectReferencer and ``Properties`` tab, and make sure that the ``ReferencedObjects`` array contains references to the ObjectReferencer itself, and to each 2DA table export in your file. Remove all other items from that array.
 
 
-<br><br>
-**1c) We pick the 2DA tables we want to modify.**
 
-We want to leave in our package file only the tables that we are modifying. Note that it may or may not be absolutely necessary, but is probably better to keep one file for each group of 2DA tables. In the figure below, we see that the ``GalaxyMap`` group contains several tables (e.g. ``Cluster``, ``Planet``, etc). If we also wanted to modify tables in the ``Equipment`` group, we'd make a separate file. Here we only want to modify ``GalaxyMap_PlotPlanet``, which defines the trackers on the galaxy map, so we'll get rid of the others.
-
-More generally, depending on how we created the package, we may have:
-
-- Additional tables: in that case, we use the right-click option to "Trash entry and children".
 
 ![](https://i.imgur.com/BEE1Q89.png)
 
