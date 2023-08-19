@@ -105,14 +105,32 @@ The file ``Autoload.ini`` in our mod directory should contain instructions for t
 
 For our example mod, it should simply include the line ``2DA1=BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X``:
 
-![](https://i.imgur.com/RYzhnlG.png)
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic8.png)
 
 - The name used here is simply the name of the 2DA package file that we created, without the ``.pcc`` at the end.
 - If we modify multiple 2DA tables in the same group (e.g. ``GalaxyMap_Planet`` and ``GalaxyMap_PlotPlanet``), they are in the same file. So that single line in ``Autoload.ini`` is sufficient.
 - If we modify 2DA tables in different groups, we have several ``BIOG_2DA_MOD_`` package files, each of them should have its own line, like this:
 
-![](https://i.imgur.com/q5QCkrX.png)
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic9.png)
 
+<br><br>
+<a name="mergemod"/>
+
+## **Alternative: Modifying 2DA tables via mergemod**
+
+Modifying 2DA tables via mergemod is generally not recommended, since it is more likely to create compatibility issues with other mods, and it makes it less easy to uninstall or temporarily disable the mod.
+
+However there are some 2DA tables for which the DLC method described above only works to modify existing rows, but not to add new rows. In this case, or in a situation where it is the intent of the mod to completely overwrite a 2DA table (and not just modify certain lines), then it can make sense to use the merge mod approach.
+
+I won't go into too much detail here, you should refer to the mergemod documentation of Mod Manager. But in brief, you need to:
+
+* Create a New Package file that contains the 2DA table that you want to replace. You can mostly follow the steps above on how to do this manually. In this case, the 2DA table should be named exactly as in ``Engine.cc``, without the ``_part_0`` at the end. And it should contain the whole (modified) 2DA table, not only the modified / added rows.
+
+* Create a .json file with the mergemod instructions. The figure below gives an example from my mod XP Rescale (which used merge mod because it was published before the DLC possibility existed, and because it fully replaces all the rows in one 2DA table). We are using the ``assetupdate`` mergemod option, to completely replace the 2DA table export in ``Engine.pcc`` by the one in our new custom package (here named ``XPRescale_default.pcc``).
+
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic10.png)
+
+* Create the .m3m file by drag&dropping the .json onto mod manager. 
 
 <br><br>
 <a name="conclusion"/>
@@ -120,4 +138,4 @@ For our example mod, it should simply include the line ``2DA1=BIOG_2DA_MOD_TUTO_
 
 Now we can install our DLC mod with mod manager, and we go check out the Galaxy Map, which is full of new exciting and extremely useful information.
 
-![](https://i.imgur.com/Fhu1KXx.png)
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic11.png)
