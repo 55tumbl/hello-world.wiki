@@ -24,14 +24,18 @@ There are 3 options for making a mod that modifies values in 2DA tables:
 
 In this tutorial we will detail and illustrate the process of modifying a 2DA table via a DLC mod, by creating a very simple mod that tells the player where Earth is, and where it isn't. This will hopefully make taking Earth back slightly easier when push will come to shove. In practice, the main steps consist in 1) Creating a DLC mod that includes the necessary 2DA package file, 2) Implementing our modifications in the 2DA table, and 3) Properly informing the game that we wish our new 2DA package file to be taken into account. We will also briefly address the situation where a merge mod may be necessary.
 
-
+<br><br>
 <a name="creation"/>
 
 ## **STEP 1. Creating a DLC mod including a 2DA package file**
 
-**1a) We create a new DLC Starter Kit using Mod Manager.**
+We start by creating a new DLC Starter Kit using Mod Manager, which has recently been upgraded with the option to add 2DA packages. So we simply need to check the boxes corresponding to the 2DA tables that we want to modify. Here we only want to modify ``GalaxyMap_PlotPlanet``, which defines the trackers on the galaxy map.
 
 ![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/2DA_pic1.jpg)
+
+Once the DLC mod has been created, we can go look inside the ``CookedPCConsole`` folder, and we'll find a file named ``BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X.pcc``. Note that the 2DA tables are divided into groups, with the ``GalaxyMap`` group containing the table we want to edit ``PlotPlanet``, but also others like ``Cluster`` or ``Planet``. If we had selected more than one table from the same group, they would end up in the same file ``BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X.pcc``. If we had also selected 2DA tables from another group (e.g. ``Equipment``), a separate file would have been created.
+
+If we open ``BIOG_2DA_MOD_TUTO_EARTH_GalaxyMap_X.pcc`` with Package Editor, we'll see that it contains 2 exports: 
 
 <br><br>**1b) We create our new 2DA DLC package file.**
 There are multiple ways to do so, but one of the easiest way (at least afaik when writing this guide) is to start from an existing 2DA package file.
