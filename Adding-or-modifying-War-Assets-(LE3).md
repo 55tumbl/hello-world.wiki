@@ -31,9 +31,15 @@ Let's briefly go over all the properties of the GAW Assets:
     * GAWAssetType_Intel, GAWAssetType_Salvage. These correspond to various things that you can retrieve from scanning in the galaxy map (Intel to get stats boosts in Liara's cabin, or credits to Salvage).
     * GAWAssetType_Artifact and GAWAssetType_Quest. These correspond to quest related items that you can retrieve from scanning in the galaxy map.
     * GAWAssetType_Device, GAWAssetType_Treasure. These are apparently unused.
-
-
-
-
+* **SubType**: This is only defined for assets of type Military, and can take the following values: GAWAssetSubType_Ground, GAWAssetSubType_Fleet, GAWAssetSubType_None. I'm not sure this is actually used by the game in any way.
+* **StartingStrength**: For a Military asset, this is its Military Strength of. For Modifier assets, it is set to 0. For other assets (e.g. Salvage), it corresponds to the amount of credits received for finding the asset.
+* **GUIName** and **GUIDescription**: these are the TLK id numbers of the strings for the name and description of the asset.
+* **bIsExploration** is set to TRUE when the asset is retrieved from scanning in the galaxy map.
+* **UnlockPlotStates[]** is an array of the Plot Bools that are set to TRUE when the asset is unlocked. This is typically (exclusively?) used for the assets of type Artifact/Quest, since retrieving the asset is a task necessary to make progress in a quest.
+* **GUICategoryID** This is the ID of the asset category (e.g. Asari, Crucible). It is defined only for Military assets.
+* **DebugConditionalDescription** I guess this was used for debugging during development. Not sure if it can be used to debug during mod development.
+* **bShowNotificationOnAward** This is self-explanatory: if set to TRUE, the game will show a notification when the asset is acquired.
+* **ImagePath** This is the image associated with the asset.
+* **NotificationImagePath** This is the image associated with the notification.
 
 
