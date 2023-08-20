@@ -1,7 +1,8 @@
 - [55tumbl](https://www.nexusmods.com/users/57559146), August 2023
 
 [Introduction](#introduction)  
-[Definition of the War Assets](#definition)      
+[Definition of the War Assets](#definition)   
+[How are War Assets acquired and saved](#acquire)       
 [Conclusion](#conclusion)  
 
 <a name="introduction"/>
@@ -42,4 +43,8 @@ Let's briefly go over all the properties of the GAW Assets:
 * **ImagePath** This is the image associated with the asset.
 * **NotificationImagePath** This is the image associated with the notification.
 
+Just below all this in ``BioUI.xml``, you will also see the property ``gawguicategories``, which contains an array of all the War Asset categories (e.g. Asari, Crucible). Modifying the categories, and how the different assets are split into those categories is a possibility (and Expanded Galaxy Mod does it), but obviously it's not going to be very compatibility-friendly.
 
+<a name="acquire"/>
+
+## How are War Assets acquired and saved
