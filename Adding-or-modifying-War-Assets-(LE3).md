@@ -36,6 +36,7 @@ Let's briefly go over all the properties of the GAW Assets:
 * **StartingStrength**: For a Military asset, this is its Military Strength of. For Modifier assets, it is set to 0. For other assets (e.g. Salvage), it corresponds to the amount of credits received for finding the asset.
 * **GUIName** and **GUIDescription**: these are the TLK id numbers of the strings for the name and description of the asset.
 * **bIsExploration** is set to TRUE when the asset is retrieved from scanning in the galaxy map.
+* **ModTargets[]** This is only for assets of type Modifier, it is an array where each entry is like ``(TargetID=6,Value=50)``, in this case meaning that this asset updates the Military asset with ID=6, and changes its Military Strenght by +50. One Modifier asset can update several Military assets.
 * **UnlockPlotStates[]** is an array of the Plot Bools that are set to TRUE when the asset is unlocked. This is typically (exclusively?) used for the assets of type Artifact/Quest, since retrieving the asset is a task necessary to make progress in a quest.
 * **GUICategoryID** This is the ID of the asset category (e.g. Asari, Crucible). It is defined only for Military assets.
 * **DebugConditionalDescription** I guess this was used for debugging during development. Not sure if it can be used to debug during mod development.
