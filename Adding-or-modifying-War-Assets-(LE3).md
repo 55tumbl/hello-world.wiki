@@ -49,3 +49,5 @@ Just below all this in ``BioUI.xml``, you will also see the property ``gawguicat
 <a name="acquire"/>
 
 ## How are War Assets acquired and saved
+
+You may have noticed that there is nothing in the definition of the assets relating to how they are acquired (excpet for ``bIsExploration``).
