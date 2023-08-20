@@ -25,7 +25,13 @@ Let's briefly go over all the properties of the GAW Assets:
 
 * **ID**: This is simply the ID of the asset, which must be unique.
 * **AssetName**: The internal name of the asset.
-* **Type**: 
+* **Type**: It can take the following values, only the first two (Military and Modifier) display in the War Terminal on the Normandy and contribute to the Military Strength of the War Assets.
+    * GAWAssetType_Military. This is the basic War Asset.
+    * GAWAssetType_Modifier. This is a modifier to a basic War Asset. It shows as "Update" in the War Terminal.
+    * GAWAssetType_Intel, GAWAssetType_Salvage. These correspond to various things that you can retrieve from scanning in the galaxy map (Intel to get stats boosts in Liara's cabin, or credits to Salvage).
+    * GAWAssetType_Artifact and GAWAssetType_Artifact. These correspond to quest related items that you can retrieve from scanning in the galaxy map.
+    * GAWAssetType_Device, GAWAssetType_Treasure. These are apparently unused.
+
 
 
 
