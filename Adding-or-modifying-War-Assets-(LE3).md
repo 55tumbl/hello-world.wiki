@@ -50,10 +50,10 @@ Just below all this in ``BioUI.xml``, you will also see the property ``gawguicat
 
 ## How War Assets are acquired and saved
 
-You may have noticed that there is nothing in the definition of the assets relating to how they are acquired (except for ``bIsExploration``, which I'm not even sure is actually used by the game). This aspect is taken care of, in different ways, by the various parts of the game that may give the player these Assets. In case of Assets obtained by scanning planets in the Galazy Map, the Assets are added as "features" to the objects containing the planetary information.
+You may have noticed that there is nothing in the definition of the assets relating to how they are acquired (except for ``bIsExploration``, which I'm not even sure is actually used by the game). This aspect is taken care of, in different ways, by the various parts of the game that may give the player these Assets. In case of Assets obtained by scanning planets in the Galazy Map, the Assets are added as "features" to the objects containing the planetary information (in ``BioD_Nor_203aGalaxyMap.pcc``).
 
 ![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/GAW_03.png)
 
-For other assets, the most common way to deliver them to the player is via sequence objects. As you can see in the figure below, there are several such objects dedicated to the management of War Assets (some are defined in SFXGame.pcc, others in the map files).
+For other assets, the most common way to deliver them to the player is via sequence objects. As you can see in the figure below, there are several ``SFXSeqAct_`` dedicated to the management of War Assets (some are defined in ``SFXGame.pcc``, others in the map files).
 
 ![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/GAW_04.png)
