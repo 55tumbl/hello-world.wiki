@@ -25,7 +25,7 @@ The property name "allassets" contains an array, in which each item corresponds 
 Let's briefly go over all the properties of the GAW Assets:
 
 * **ID**: This is simply the ID of the asset, which must be unique.
-* **AssetName**: The internal name of the asset.
+* **AssetName**: The internal name of the asset, which must also be unique.
 * **Type**: It can take the following values, only the first two (Military and Modifier) display in the War Terminal on the Normandy and contribute to the Military Strength of the War Assets.
     * GAWAssetType_Military. This is the basic War Asset.
     * GAWAssetType_Modifier. This is a modifier to a basic War Asset. It shows as "Update" in the War Terminal.
@@ -50,4 +50,10 @@ Just below all this in ``BioUI.xml``, you will also see the property ``gawguicat
 
 ## How War Assets are acquired and saved
 
-You may have noticed that there is nothing in the definition of the assets relating to how they are acquired (excpet for ``bIsExploration``).
+You may have noticed that there is nothing in the definition of the assets relating to how they are acquired (except for ``bIsExploration``, which I'm not even sure is actually used by the game). This aspect is taken care of, in different ways, by the various parts of the game that may give the player these Assets. In case of Assets obtained by scanning planets in the Galazy Map, the Assets are added as "features" to the objects containing the planetary information.
+
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/GAW_03.png)
+
+For other assets, the most common way to deliver them to the player is via sequence objects. As you can see in the figure below, there are several such objects dedicated to the management of War Assets (some are defined in SFXGame.pcc, others in the map files).
+
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/GAW_04.png)
