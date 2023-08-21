@@ -2,7 +2,7 @@
 
 [Introduction](#introduction)  
 [Definition of the War Assets](#definition)   
-[How are War Assets acquired and saved](#acquire)       
+[How War Assets are acquired and saved](#acquire)       
 [Conclusion](#conclusion)  
 
 <a name="introduction"/>
@@ -48,6 +48,6 @@ Just below all this in ``BioUI.xml``, you will also see the property ``gawguicat
 
 <a name="acquire"/>
 
-## How are War Assets acquired and saved
+## How War Assets are acquired and saved
 
 You may have noticed that there is nothing in the definition of the assets relating to how they are acquired (excpet for ``bIsExploration``).
