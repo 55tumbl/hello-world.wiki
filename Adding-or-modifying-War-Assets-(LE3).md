@@ -33,7 +33,7 @@ Let's briefly go over all the properties of the GAW Assets:
     * GAWAssetType_Artifact and GAWAssetType_Quest. These correspond to quest related items that you can retrieve from scanning in the galaxy map.
     * GAWAssetType_Device, GAWAssetType_Treasure. These are apparently unused.
 * **SubType**: This is only defined for assets of type Military, and can take the following values: GAWAssetSubType_Ground, GAWAssetSubType_Fleet, GAWAssetSubType_None. I'm not sure this is actually used by the game in any way.
-* **StartingStrength**: For a Military asset, this is its Military Strength. For Modifier assets, it is set to 0. For other assets (e.g. Salvage), it corresponds to the amount of credits received for finding the asset.
+* **StartingStrength**: For a Military asset, this is its Military Strength. For Salvage and Artifact assets, it corresponds to the amount of credits received for finding the asset. For other asset types (Modifier, Intel, Quest), it is set to 0.
 * **GUIName** and **GUIDescription**: these are the TLK id numbers of the strings for the name and description of the asset.
 * **bIsExploration** is set to TRUE when the asset is retrieved from scanning in the galaxy map.
 * **ModTargets[]** This is only for assets of type Modifier, it is an array where each entry is like ``(TargetID=6,Value=50)``, in this case meaning that this asset updates the Military asset with ID=6, and changes its Military Strenght by +50. One Modifier asset can update several Military assets.
