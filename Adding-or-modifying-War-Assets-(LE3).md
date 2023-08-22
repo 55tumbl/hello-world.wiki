@@ -62,7 +62,7 @@ Once acquired, the Assets are recorded in the save file, with just two numbers p
 
 You can see (and modify) the Assets acquired with the Trilogy Save Editor, under the ``Raw Data`` tab: expand the ``Player`` section and then the ``War Assets`` section.
 
-A consequence of this is that the Military Strength of the Assets defined in ``BioUI.xml`` is only taken into account at the moment the Asset is acquired. If you make a mod that changes the ``StartingValue`` or the ``ModTargets`` fields of an existing asset, those changes will only affect the game if the mod was installed at the moment the Asset is acquired. Installing the mod afterwards will not change the Asset values retrospectively.
+A consequence of this is that the Military Strength of the Assets defined in ``BioUI.xml`` is only taken into account at the moment the Asset is acquired. If you make a mod that changes the ``StartingValue`` or the ``ModTargets`` fields of an existing asset, these changes will only affect the game if the mod was installed at the moment the Asset is acquired. Installing the mod afterwards will not change the Asset values retrospectively. One way around this is to install my mod [War Assets Tweaks](https://www.nexusmods.com/masseffectlegendaryedition/mods/1733), which forces the game to recalculate the value of the Assets. Shameless plug maybe, but that part of the mod was made exactly for this.
 
 
 
