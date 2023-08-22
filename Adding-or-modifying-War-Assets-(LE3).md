@@ -57,3 +57,12 @@ You may have noticed that there is nothing in the definition of the assets relat
 For other assets, the most common way to deliver them to the player is via sequence objects. As you can see in the figure below, there are several ``SFXSeqAct_`` dedicated to the management of War Assets (some are defined in ``SFXGame.pcc``, others in the map files).
 
 ![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/GAW_04.png)
+
+Once acquired, the Assets are recorded in the save file, with just two numbers per asset: ``ID`` and ``Value``. These numbers correspond respectively to the unique ``ID`` of the Asset (as defined in ``BioUI.xml``), and the current Military Strength associated with Military-type Assets. So for example if a Military Asset (``ID=10``) has a starting strength of 100, and a Modifier Asset (``ID=11``) with ``ModTargets[0]=(TargetID=10,Value=50)`` was acquired too, the save file will have an entry for the Military Asset (``ID=10, Value=150``) and for the Modifier Asset (``ID=11, Value=0``).
+
+You can see (and modify) the Assets acquired with the Trilogy Save Editor, under the ``Raw Data`` tab: expand the ``Player`` section and then the ``War Assets`` section.
+
+A consequence of this is that the Military Strength of the Assets defined in ``BioUI.xml`` is only taken into account at the moment the Asset is acquired. If you make a mod that changes the ``StartingValue`` or the ``ModTargets`` fields of an existing asset, those changes will only affect the game if the mod was installed at the moment the Asset is acquired. Installing the mod afterwards will not change the Asset values retrospectively.
+
+
+
