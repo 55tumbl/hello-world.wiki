@@ -63,8 +63,9 @@ Once acquired, the Assets are recorded in the save file, with just two numbers p
 Let's take the example of the Alliance Third Fleet, currrently displaying in the War Terminal with a Military Strength of 115:
 ![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/GAW_05.png)
 
+As we can see below, the Alliance Third Fleet (Military Asset with ``ID=4``) has a starting strength of 90, is recorded in the save file with ``Value=115``. This is because the Alliance Cruiser London was acquired as well (Modifier Asset with ``ID=37`` and ``ModTargets[0]=(TargetID=4,Value=25)``, and updated the value of the Military Strength of the Third Fleet. The Modifier Asset is recorded in the save file as well (to ensure that it is not acquired twice), but with ``Value=0``.
 
- for example if a Military Asset (``ID=10``) has a starting strength of 100, and a Modifier Asset (``ID=11``) with ``ModTargets[0]=(TargetID=10,Value=50)`` was acquired too, the save file will have an entry for the Military Asset (``ID=10, Value=150``) and for the Modifier Asset (``ID=11, Value=0``).
+![](https://raw.githubusercontent.com/55tumbl/hello-world/master/images/ME/GAW_05.png)
 
 
 A consequence of this is that the Military Strength of the Assets defined in ``BioUI.xml`` is only taken into account at the moment the Asset is acquired. If you make a mod that changes the ``StartingValue`` or the ``ModTargets`` fields of an existing asset, these changes will only affect the game if the mod was installed at the moment the Asset is acquired. Installing the mod afterwards will not change the Asset values retrospectively. One way around this is to install my mod [War Assets Tweaks](https://www.nexusmods.com/masseffectlegendaryedition/mods/1733), which forces the game to recalculate the value of the Assets. Shameless plug maybe, but that part of the mod was made exactly for this.
